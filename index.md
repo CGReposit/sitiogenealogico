@@ -24,7 +24,7 @@ description: Archivo genealógico de la familia Guerra-Martín
     <a class="archive-card" href="{{ '/family-directory.html' | relative_url }}">
       <span class="archive-icon" aria-hidden="true">👥</span>
       <h3>Registro familiar</h3>
-      <p>Directorio de familiares y acceso a sus fichas individuales.</p>
+      <p>Directorio de familiares con fechas de vida, progenitores y listas de hermanos.</p>
     </a>
 
     <a class="archive-card" href="https://www.familyecho.com/?c=bxcotnistqrnpium&amp;f=641068631401477405" target="_blank" rel="noopener noreferrer">

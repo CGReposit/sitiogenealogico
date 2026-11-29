@@ -1,8 +1,8 @@
 <div align="center">
 
-# Archivo genealógica familiar
+# Archivo genealógica familiar - Guerra Martín
 
-<img src="castillatierra.jpg" alt="Castilla, tierra de origen de la familia" width="720">
+<img src="castillatierra.jpg" alt="Castilla" width="720">
 
 *Investigación de la rama materna de mi familia*
 

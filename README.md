@@ -4,7 +4,6 @@
 
 <img src="castillatierra.jpg" alt="Castilla" width="720">
 
-*Investigación de la rama materna de mi familia*
 
 </div>
 
@@ -22,6 +21,6 @@ El propósito es mantener un registro organizado de la historia familiar y facil
 
 <div align="left">
 
-*Un proyecto familiar para conocer y conservar nuestras raíces.*
+*Un proyecto personal para mi familia*
 
 </div>

@@ -93,11 +93,11 @@ permalink: /family-directory.html
   }
 
   function branchFor(person) {
-    const text = normalize([person.n, ...(person.p || [])].join(' '));
-    if (text.includes('martin') || text.includes('tomero') || text.includes('tomasa del barrio') || text.includes('deogracias')) return 'martin-tomero';
-    if (text.includes('ortega san roman') || text.includes('eulogio ortega') || text.includes('isabel san roman') || text.includes('saturnino ortega')) return 'ortega-san-roman';
-    if (text.includes('guerra ortega') || text.includes('aquilino guerra') || text.includes('manuela francisca')) return 'guerra-ortega';
-    if (text.includes('guerra hidalgo') || text.includes('basilisa hidalgo') || text.includes('avencio guerra cadenas') || text.includes('obregon')) return 'guerra-hidalgo';
+    const name = normalize(person.n);
+    if (name.includes('martin') || name.includes('tomero') || name === 'tomasa del barrio' || name === 'deogracias martin') return 'martin-tomero';
+    if (name.includes('guerra ortega')) return 'guerra-ortega';
+    if (name.includes('ortega san roman') || name.includes('eulogio ortega gonzalez')) return 'ortega-san-roman';
+    if (name.includes('guerra hidalgo') || name.includes('hidalgo obregon') || name.includes('guerra cadenas') || name.includes('guerra rubio') || name.includes('obregon') || name.includes('cadenas')) return 'guerra-hidalgo';
     return 'other';
   }
 

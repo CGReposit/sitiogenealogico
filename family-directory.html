@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Registro familiar
-description: Directorio genealógico ampliado de la familia Guerra Martín, con fechas y hermanos registrados.
+description: Directorio genealógico de la familia Guerra Martín
 permalink: /family-directory.html
 ---
 
@@ -16,156 +16,145 @@ permalink: /family-directory.html
     <p>Archivo genealógico de la familia Guerra Martín</p>
   </header>
 
-  <div class="directory-count" id="directory-count" aria-live="polite">
-    Cargando el registro familiar…
+  <div class="directory-count">
+    Personas identificadas total o parcialmente: <strong>13</strong>
   </div>
 
   <div class="directory-explanation">
-    <p>Este directorio reúne las personas incluidas en la exportación familiar de noviembre de 2026. Para cada persona se muestran las fechas de vida disponibles, sus progenitores, pareja o cónyuge y los hermanos que pueden identificarse a partir de los progenitores compartidos.</p>
-    <p>La ausencia de fechas o de hermanos en una ficha no significa que esa información no exista: indica únicamente que no consta en la exportación consultada. Los grupos de hermanos reflejan los datos registrados y pueden estar incompletos.</p>
+    <p>Este directorio reúne a las personas confirmadas hasta ahora en el árbol familiar. El registro comienza con una persona de referencia y avanza hacia sus padres, abuelos y bisabuelos.</p>
+    <p>Los datos todavía desconocidos se mantienen expresamente como pendientes para distinguir la información documentada de aquello que aún requiere investigación.</p>
   </div>
 
-  <section class="directory-section" aria-labelledby="people-heading">
-    <h2 id="people-heading">Personas de la familia</h2>
-    <p class="directory-section-note">Busca por nombre o filtra por rama familiar. Abre cada ficha para consultar sus relaciones.</p>
-    <div class="directory-controls">
-      <label class="directory-search-label" for="family-search">Buscar una persona</label>
-      <input id="family-search" class="directory-search" type="search" placeholder="Escribe un nombre…" autocomplete="off">
-      <label class="directory-search-label" for="family-branch">Rama familiar</label>
-      <select id="family-branch" class="directory-search">
-        <option value="all">Todas las ramas</option>
-        <option value="guerra-hidalgo">Guerra–Hidalgo</option>
-        <option value="guerra-ortega">Guerra–Ortega</option>
-        <option value="martin-tomero">Martín–Tomero</option>
-        <option value="ortega-san-roman">Ortega–San Román</option>
-        <option value="other">Otras personas y ramas</option>
-      </select>
+  <section class="directory-section">
+    <h2>Persona de referencia</h2>
+    <p class="directory-section-note">Punto de partida del árbol familiar actual.</p>
+    <div class="directory-people">
+      <article class="directory-person">
+        <h3><span class="directory-pending">[Nombre pendiente]</span> Guerra Martín</h3>
+        <p class="person-dates">Datos personales pendientes</p>
+        <div class="directory-info-row"><span class="directory-info-label">Padre:</span><span class="directory-info-value">Eulogio Guerra Ortega</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Madre:</span><span class="directory-info-value">Urbana Martín Tomero</span></div>
+      </article>
     </div>
-    <div class="directory-people" id="family-people" aria-live="polite">
-      <p>Preparando las fichas familiares…</p>
+  </section>
+
+  <section class="directory-section">
+    <h2>Padres</h2>
+    <p class="directory-section-note">Primera generación ascendente.</p>
+    <div class="directory-people">
+      <article class="directory-person">
+        <h3>Eulogio Guerra Ortega</h3>
+        <p class="person-dates">† 22 octubre 2010</p>
+        <div class="directory-info-row"><span class="directory-info-label">Padre:</span><span class="directory-info-value">Aquilino Guerra Hidalgo</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Madre:</span><span class="directory-info-value">Manuela Ortega San Román</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Esposa:</span><span class="directory-info-value">Urbana Martín Tomero</span></div>
+      </article>
+
+      <article class="directory-person">
+        <h3>Urbana Martín Tomero</h3>
+        <p class="person-dates">31 octubre 1928 – 26 marzo 2024 †</p>
+        <div class="directory-info-row"><span class="directory-info-label">Padre:</span><span class="directory-info-value">Marcos Martín del Barrio</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Madre:</span><span class="directory-info-value">Jacinta Tomero Díaz</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Esposo:</span><span class="directory-info-value">Eulogio Guerra Ortega</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="directory-section">
+    <h2>Abuelos</h2>
+    <p class="directory-section-note">Segunda generación ascendente: las ramas Guerra–Ortega y Martín–Tomero.</p>
+    <div class="directory-people">
+      <article class="directory-person">
+        <h3>Aquilino Guerra Hidalgo</h3>
+        <p class="person-dates">Fechas desconocidas · Fallecido †</p>
+        <div class="directory-info-row"><span class="directory-info-label">Esposa:</span><span class="directory-info-value">Manuela Ortega San Román</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Hijo:</span><span class="directory-info-value">Eulogio Guerra Ortega</span></div>
+      </article>
+
+      <article class="directory-person">
+        <h3>Manuela Ortega San Román</h3>
+        <p class="person-dates">Fechas desconocidas · Fallecida †</p>
+        <div class="directory-info-row"><span class="directory-info-label">Esposo:</span><span class="directory-info-value">Aquilino Guerra Hidalgo</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Hijo:</span><span class="directory-info-value">Eulogio Guerra Ortega</span></div>
+      </article>
+
+      <article class="directory-person">
+        <h3>Marcos Martín del Barrio</h3>
+        <p class="person-dates">Fechas desconocidas · Fallecido †</p>
+        <div class="directory-info-row"><span class="directory-info-label">Padre:</span><span class="directory-info-value">Deogracias Martín</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Madre:</span><span class="directory-info-value">Tomasa del Barrio</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Esposa:</span><span class="directory-info-value">Jacinta Tomero Díaz</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Hija:</span><span class="directory-info-value">Urbana Martín Tomero</span></div>
+      </article>
+
+      <article class="directory-person">
+        <h3>Jacinta Tomero Díaz</h3>
+        <p class="person-dates">Fechas desconocidas · Fallecida †</p>
+        <div class="directory-info-row"><span class="directory-info-label">Esposo:</span><span class="directory-info-value">Marcos Martín del Barrio</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Hija:</span><span class="directory-info-value">Urbana Martín Tomero</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="directory-section">
+    <h2>Bisabuelos identificados</h2>
+    <p class="directory-section-note">Tercera generación ascendente actualmente documentada.</p>
+    <div class="directory-people">
+      <article class="directory-person">
+        <h3>Deogracias Martín</h3>
+        <p class="person-dates">Fechas desconocidas</p>
+        <div class="directory-info-row"><span class="directory-info-label">Esposa:</span><span class="directory-info-value">Tomasa del Barrio</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Hijos:</span><span class="directory-info-value">Marcos, Teodomiro, Floriano, Manuela y Teógenes</span></div>
+      </article>
+
+      <article class="directory-person">
+        <h3>Tomasa del Barrio</h3>
+        <p class="person-dates">Fechas desconocidas</p>
+        <div class="directory-info-row"><span class="directory-info-label">Esposo:</span><span class="directory-info-value">Deogracias Martín</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Hijos:</span><span class="directory-info-value">Marcos, Teodomiro, Floriano, Manuela y Teógenes</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="directory-section">
+    <h2>Familia colateral</h2>
+    <p class="directory-section-note">Hermanos de Marcos Martín del Barrio.</p>
+    <div class="directory-people">
+      <article class="directory-person">
+        <h3>Floriano Martín del Barrio</h3>
+        <p class="person-dates">Fallecido †</p>
+        <div class="directory-info-row"><span class="directory-info-label">Padre:</span><span class="directory-info-value">Deogracias Martín</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Madre:</span><span class="directory-info-value">Tomasa del Barrio</span></div>
+      </article>
+
+      <article class="directory-person">
+        <h3>Manuela Martín del Barrio</h3>
+        <p class="person-dates">Fallecida †</p>
+        <div class="directory-info-row"><span class="directory-info-label">Padre:</span><span class="directory-info-value">Deogracias Martín</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Madre:</span><span class="directory-info-value">Tomasa del Barrio</span></div>
+      </article>
+
+      <article class="directory-person">
+        <h3>Teodomiro Martín del Barrio</h3>
+        <p class="person-dates">Fallecido †</p>
+        <div class="directory-info-row"><span class="directory-info-label">Padre:</span><span class="directory-info-value">Deogracias Martín</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Madre:</span><span class="directory-info-value">Tomasa del Barrio</span></div>
+      </article>
+
+      <article class="directory-person">
+        <h3>Teógenes Martín del Barrio</h3>
+        <p class="person-dates">Fallecido †</p>
+        <div class="directory-info-row"><span class="directory-info-label">Padre:</span><span class="directory-info-value">Deogracias Martín</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Madre:</span><span class="directory-info-value">Tomasa del Barrio</span></div>
+      </article>
     </div>
   </section>
 
   <div class="directory-source">
-    <strong>Fuente:</strong> exportación de Family Echo descargada el 29 de noviembre de 2026. Las relaciones entre hermanos se han agrupado cuando la exportación registra los mismos dos progenitores. Las fechas parciales se presentan tal como constan en el archivo; no se han completado mediante estimaciones.
+    <strong>Fuente:</strong> exportación de Family Echo del 3 de septiembre de 2026. Las fechas, lugares y relaciones pendientes se incorporarán cuando puedan verificarse.
   </div>
 
   <div class="directory-action">
-    <a class="directory-button" href="https://www.familyecho.com/?c=bxcotnistqrnpium&amp;f=641068631401477405" target="_blank" rel="noopener noreferrer">Ver el árbol interactivo completo</a>
+    <a class="directory-button" href="https://www.familyecho.com/?c=bxcotnistqrnpium&amp;f=641068631401477405" target="_blank" rel="noopener noreferrer">Ver el árbol completo</a>
   </div>
 </div>
-
-<style>
-  .directory-controls { display:grid; grid-template-columns:1fr; gap:.45rem; max-width:620px; margin:1.2rem 0 1.5rem; }
-  .directory-search-label { font-size:.88rem; font-weight:600; color:#665847; }
-  .directory-search { width:100%; box-sizing:border-box; padding:.75rem .85rem; border:1px solid #cfc4b4; border-radius:4px; background:#fffdf9; color:#342d25; font:inherit; }
-  .family-person { background:#fffdf9; border:1px solid #e3dbcf; border-radius:5px; padding:1rem 1.15rem; margin:0 0 .85rem; }
-  .family-person h3 { margin:.05rem 0 .25rem; }
-  .family-person .person-dates { margin:.15rem 0 .8rem; color:#796b5b; font-size:.92rem; }
-  .family-person details { border-top:1px solid #eee7dc; padding-top:.65rem; }
-  .family-person summary { cursor:pointer; font-weight:600; color:#66513a; }
-  .family-relations { display:grid; gap:.55rem; margin-top:.7rem; }
-  .family-relation { margin:0; line-height:1.5; }
-  .family-relation strong { color:#594936; }
-  .family-muted { color:#766d63; font-style:italic; }
-  .family-note { margin:.65rem 0 0; font-size:.9rem; color:#665e54; }
-  @media (min-width:700px) { .directory-controls { grid-template-columns:1fr 1fr; align-items:end; } }
-</style>
-
-<script>
-(async function () {
-  const peopleContainer = document.getElementById('family-people');
-  const countContainer = document.getElementById('directory-count');
-  const searchInput = document.getElementById('family-search');
-  const branchSelect = document.getElementById('family-branch');
-
-  const escapeHtml = (value) => String(value ?? '').replace(/[&<>"']/g, char => ({
-    '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'
-  })[char]);
-
-  const normalize = value => String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
-
-  function lifespan(person) {
-    if (person.b && person.d) return person.b + ' – ' + person.d;
-    if (person.b) return person.b + ' – fallecimiento no indicado';
-    if (person.d) return person.d;
-    return 'Fechas de nacimiento y fallecimiento no indicadas';
-  }
-
-  function branchFor(person) {
-    const name = normalize(person.n);
-    if (name.includes('martin') || name.includes('tomero') || name === 'tomasa del barrio' || name === 'deogracias martin') return 'martin-tomero';
-    if (name.includes('guerra ortega')) return 'guerra-ortega';
-    if (name.includes('ortega san roman') || name.includes('eulogio ortega gonzalez')) return 'ortega-san-roman';
-    if (name.includes('guerra hidalgo') || name.includes('hidalgo obregon') || name.includes('guerra cadenas') || name.includes('guerra rubio') || name.includes('obregon') || name.includes('cadenas')) return 'guerra-hidalgo';
-    return 'other';
-  }
-
-  try {
-    const response = await fetch('{{ "/family-data.json" | relative_url }}');
-    if (!response.ok) throw new Error('No se pudo cargar el archivo de datos.');
-    const data = await response.json();
-    const people = data.people || [];
-
-    const parentKey = person => (person.p || []).length === 2
-      ? person.p.map(normalize).sort().join('|')
-      : '';
-
-    function siblingsFor(person) {
-      const key = parentKey(person);
-      if (!key) return [];
-      return people.filter(other => other.n !== person.n && parentKey(other) === key)
-        .sort((a,b) => a.n.localeCompare(b.n, 'es'));
-    }
-
-    function renderPerson(person) {
-      const siblings = siblingsFor(person);
-      const parents = person.p && person.p.length
-        ? person.p.map(escapeHtml).join(' y ')
-        : '<span class="family-muted">No constan progenitores en la exportación.</span>';
-      const partners = person.s && person.s.length
-        ? person.s.map(escapeHtml).join(', ')
-        : '<span class="family-muted">No consta pareja en la exportación.</span>';
-      const siblingMarkup = siblings.length
-        ? '<ul>' + siblings.map(sibling => '<li>' + escapeHtml(sibling.n) + ' <span class="family-muted">(' + escapeHtml(lifespan(sibling)) + ')</span></li>').join('') + '</ul>'
-        : '<p class="family-muted">No constan hermanos identificables con los datos de progenitores disponibles.</p>';
-      return `
-        <article class="family-person">
-          <h3>${escapeHtml(person.n)}</h3>
-          <p class="person-dates">${escapeHtml(lifespan(person))}</p>
-          <details>
-            <summary>Ver progenitores, pareja y hermanos</summary>
-            <div class="family-relations">
-              <p class="family-relation"><strong>Progenitores:</strong> ${parents}</p>
-              <p class="family-relation"><strong>Pareja / cónyuge:</strong> ${partners}</p>
-              <div class="family-relation"><strong>Hermanos (${siblings.length} identificados):</strong>${siblingMarkup}</div>
-              ${person.l ? '<p class="family-relation"><strong>Lugar:</strong> ' + escapeHtml(person.l) + '</p>' : ''}
-              ${person.note ? '<p class="family-note">' + escapeHtml(person.note) + '</p>' : ''}
-            </div>
-          </details>
-        </article>`;
-    }
-
-    function render() {
-      const query = normalize(searchInput.value);
-      const branch = branchSelect.value;
-      const filtered = people.filter(person => {
-        const matchesText = normalize([person.n, ...(person.p || []), ...(person.s || [])].join(' ')).includes(query);
-        const matchesBranch = branch === 'all' || branchFor(person) === branch;
-        return matchesText && matchesBranch;
-      }).sort((a,b) => a.n.localeCompare(b.n, 'es'));
-      countContainer.innerHTML = 'Personas registradas: <strong>' + people.length + '</strong> · Mostrando: <strong>' + filtered.length + '</strong>';
-      peopleContainer.innerHTML = filtered.length
-        ? filtered.map(renderPerson).join('')
-        : '<p class="family-muted">No se encontraron personas con esos criterios.</p>';
-    }
-
-    searchInput.addEventListener('input', render);
-    branchSelect.addEventListener('change', render);
-    render();
-  } catch (error) {
-    countContainer.textContent = 'No se pudo cargar el registro familiar.';
-    peopleContainer.innerHTML = '<p class="family-muted">Comprueba la conexión o vuelve a cargar la página.</p>';
-  }
-})();
-</script>

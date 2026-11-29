@@ -1,50 +1,29 @@
-# Archivo genealógico familiar
+<div align="center">
 
-Este repositorio reúne y organiza información genealógica de distintas ramas familiares. Su propósito es conservar la memoria de sus integrantes y facilitar la consulta de sus vínculos familiares a lo largo de las generaciones.
+# Investigación genealógica familiar
 
-## Objetivos
+<img src="castillatierra.jpg" alt="Castilla, tierra de origen de la familia" width="720">
 
-- Reunir los datos familiares disponibles en un espacio común.
-- Documentar, cuando constan, nombres, fechas y lugares de nacimiento y defunción.
-- Facilitar la consulta de progenitores, parejas y hermanos.
-- Presentar las distintas ramas familiares de forma clara y navegable.
-- Mantener una base de datos estructurada que pueda ampliarse y corregirse conforme aparezcan nuevas fuentes.
+*Investigación de la rama materna de mi familia*
 
-## Contenido del repositorio
-
-| Archivo | Descripción |
-| --- | --- |
-| `index.md` | Página principal del sitio. |
-| `family-directory.html` | Directorio interactivo con búsqueda, filtros por rama familiar y fichas desplegables. |
-| `family-data.json` | Datos genealógicos estructurados que utiliza el directorio. |
-| `_config.yml` | Configuración del sitio Jekyll y de GitHub Pages. |
-
-## Organización de las fichas
-
-Cada ficha puede incluir:
-
-- **Datos personales:** nombre y fechas de nacimiento y defunción, cuando se conocen.
-- **Progenitores:** los padres registrados para esa persona.
-- **Pareja o cónyuge:** cuando figura en los datos disponibles.
-- **Hermanos:** personas que comparten los mismos dos progenitores registrados, junto con sus fechas de vida cuando constan.
-- **Lugares y notas:** información adicional conservada en el registro genealógico.
-
-Las relaciones entre hermanos se calculan a partir de los progenitores consignados en los datos. Por ello, que una persona no aparezca en una lista de hermanos no demuestra necesariamente que no los tuviera: puede significar que la información disponible es incompleta.
-
-## Fuentes y criterios
-
-La información procede de los registros familiares recopilados y de las exportaciones del árbol genealógico utilizadas para actualizar el proyecto. Se procura conservar los datos tal como aparecen en las fuentes y no completar fechas, lugares o parentescos mediante suposiciones.
-
-Cuando un dato no está disponible, se indica como desconocido o se deja sin especificar. Las fechas parciales se mantienen con el grado de precisión que ofrece la fuente.
-
-## Consultar el árbol genealógico
-
-El sitio web está pensado para consultarse desde el navegador. La sección **Directorio familiar** permite explorar los registros y acceder al árbol genealógico externo cuando se necesite una vista más amplia de las relaciones.
-
-## Futuras actualizaciones
-
-Este es un proyecto familiar en evolución. Nuevos documentos, fotografías y datos contrastados permitirán completar las fichas y ampliar las ramas representadas. Se recomienda registrar la procedencia de cada dato nuevo y distinguir siempre entre información documentada y datos pendientes de confirmar.
+</div>
 
 ---
 
-*Proyecto de conservación y consulta de la memoria genealógica familiar.*
+Este repositorio está dedicado a la investigación genealógica de la familia de mi madre (rama materna).
+
+Su objetivo es recopilar, organizar y conservar información sobre nuestros antepasados y familiares, reconstruyendo las distintas generaciones y sus vínculos familiares.
+
+El proyecto incluye un árbol genealógico y un directorio con información sobre cada persona, como nombres, fechas y lugares de nacimiento y defunción, progenitores, parejas y hermanos, siempre que estos datos estén disponibles.
+
+La información se actualiza a medida que avanzo en la investigación y encuentro nuevos datos, documentos y registros familiares.
+
+El propósito es mantener un registro organizado de la historia familiar y facilitar su consulta para las generaciones futuras.
+
+---
+
+<div align="center">
+
+*Un proyecto familiar para conocer y conservar nuestras raíces.*
+
+</div>

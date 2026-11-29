@@ -1,7 +1,5 @@
 # Archivo genealógico familiar
 
-![Paisaje de Segovia con la catedral al fondo](assets/segovia-portada.jpg)
-
 Este repositorio reúne y organiza información genealógica de distintas ramas familiares. Su propósito es conservar la memoria de sus integrantes y facilitar la consulta de sus vínculos familiares a lo largo de las generaciones.
 
 ## Objetivos
@@ -20,7 +18,6 @@ Este repositorio reúne y organiza información genealógica de distintas ramas 
 | `family-directory.html` | Directorio interactivo con búsqueda, filtros por rama familiar y fichas desplegables. |
 | `family-data.json` | Datos genealógicos estructurados que utiliza el directorio. |
 | `_config.yml` | Configuración del sitio Jekyll y de GitHub Pages. |
-| `assets/segovia-portada.jpg` | Imagen de cabecera del repositorio. |
 
 ## Organización de las fichas
 

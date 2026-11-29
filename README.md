@@ -1,6 +1,6 @@
 <div align="center">
 
-# Investigación genealógica familiar
+# Archivo genealógica familiar
 
 <img src="castillatierra.jpg" alt="Castilla, tierra de origen de la familia" width="720">
 
@@ -16,9 +16,7 @@ Su objetivo es recopilar, organizar y conservar información sobre nuestros ante
 
 El proyecto incluye un árbol genealógico y un directorio con información sobre cada persona, como nombres, fechas y lugares de nacimiento y defunción, progenitores, parejas y hermanos, siempre que estos datos estén disponibles.
 
-La información se actualiza a medida que avanzo en la investigación y encuentro nuevos datos, documentos y registros familiares.
-
-El propósito es mantener un registro organizado de la historia familiar y facilitar su consulta para las generaciones futuras.
+El propósito es mantener un registro organizado de la historia familiar y facilitar su consulta.
 
 ---
 

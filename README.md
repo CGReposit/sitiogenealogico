@@ -20,7 +20,7 @@ El propósito es mantener un registro organizado de la historia familiar y facil
 
 ---
 
-<div align="center">
+<div align="left">
 
 *Un proyecto familiar para conocer y conservar nuestras raíces.*
 

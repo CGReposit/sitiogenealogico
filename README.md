@@ -11,11 +11,10 @@
 
 Este repositorio está dedicado a la investigación genealógica de la familia de mi madre (rama materna).
 
-Su objetivo es recopilar, organizar y conservar información sobre nuestros antepasados y familiares, reconstruyendo las distintas generaciones y sus vínculos familiares.
+Su objetivo es recopilar, organizar, reconstruir y poder visualizar los vínculos familiares de nuestros antepasado. Así se puede mantener un registro organizado con la historia familiar y facilitar su consulta.
 
-El proyecto incluye un árbol genealógico y un directorio con información sobre cada persona, como nombres, fechas y lugares de nacimiento y defunción, progenitores, parejas y hermanos, siempre que estos datos estén disponibles.
+El proyecto incluye un árbol genealógico y un directorio con información sobre cada persona, como nombres, fechas y lugares de nacimiento y defunción, padres, parejas y hermanos, siempre que estos datos los tengamos. 
 
-El propósito es mantener un registro organizado de la historia familiar y facilitar su consulta.
 
 ---
 

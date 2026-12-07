@@ -65,6 +65,33 @@ permalink: /family-directory.html
   .directory-example .directory-siblings > .sibling-icons { display: flex; margin: .65rem 0 .4rem; gap: 5px; }
   .directory-example .directory-siblings:not([open]) > .sibling-icons { display: none; }
   .directory-example .directory-person h3 a { color: inherit; text-decoration: underline; text-underline-offset: .15em; }
+  /* Keep labels and values in separate, non-overlapping columns. */
+  .directory-example .directory-info-row {
+    display: grid !important;
+    grid-template-columns: minmax(9.5em, max-content) minmax(0, 1fr);
+    column-gap: .85rem;
+    align-items: baseline;
+    margin-bottom: .35rem;
+  }
+  .directory-example .directory-info-label {
+    width: auto !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    white-space: normal;
+    overflow-wrap: normal;
+  }
+  .directory-example .directory-info-value {
+    width: auto !important;
+    min-width: 0 !important;
+    overflow-wrap: break-word;
+  }
+  @media (max-width: 600px) {
+    .directory-example .directory-info-row {
+      grid-template-columns: minmax(0, 1fr);
+      row-gap: .1rem;
+      margin-bottom: .65rem;
+    }
+  }
 </style>
 
 <div class="directory-example">

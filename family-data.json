@@ -1,13 +1,28 @@
 {
-  "source": "Exportación de Family Echo descargada el 29 de noviembre de 2026",
+  "source": "Exportación GEDCOM de Family Echo del 11 de diciembre de 2026 y fuentes documentales citadas en el registro familiar.",
   "people": [
     {
-      "n": "Amalia Obregón Torres",
-      "p": [],
-      "s": [
-        "Manuel Hidalgo Rivera"
+      "n": "Agustín Argüello y Castrillo",
+      "p": [
+        "Isabel Castrillo Grano",
+        "Melchor Argüello"
       ],
-      "d": "Fallecida en 1904"
+      "s": [
+        "Isabel Yela Morales"
+      ],
+      "b": "27 agosto 1725",
+      "d": "15 octubre 1804",
+      "l": "Nacimiento: Villalpando · Fallecimiento: Palencia · Sepultura: Catedral de Palencia"
+    },
+    {
+      "n": "Alberto Tomero Díaz",
+      "p": [
+        "Jacinta Tomero Díaz",
+        "Marcos Martín del Barrio"
+      ],
+      "d": "Fallecido",
+      "l": "Nacimiento: Aldeonsancho (Cantalejo)",
+      "note": "Family Echo registra a Marcos y Jacinta como padres. La filiación está pendiente de comprobación."
     },
     {
       "n": "Amalia Guerra Hidalgo",
@@ -15,7 +30,15 @@
         "Basilisa Hidalgo Obregón",
         "Avencio Guerra Cadenas"
       ],
-      "d": "Fallecida en 1957"
+      "d": "1957"
+    },
+    {
+      "n": "Amalia Obregón Torres",
+      "p": [],
+      "s": [
+        "Manuel Hidalgo Rivera"
+      ],
+      "d": "1904"
     },
     {
       "n": "Ana María «Ana Mari» Guerra Ortega",
@@ -25,28 +48,24 @@
       ],
       "b": "10 marzo 1930",
       "d": "25 mayo 1986",
-      "l": "Benavente"
+      "l": "Nacimiento: Benavente"
     },
     {
-      "n": "Angela «Nines» Cottereau Hernandez",
-      "p": [],
-      "s": [
-        "Avencio Guerra Ortega"
-      ],
-      "b": "1925",
-      "d": "1977"
-    },
-    {
-      "n": "Avencio Guerra Ortega",
+      "n": "Aquilino Guerra Hidalgo",
       "p": [
-        "Manuela Francisca Ortega San Román",
-        "Aquilino Guerra Hidalgo"
+        "Basilisa Hidalgo Obregón",
+        "Avencio Guerra Cadenas"
       ],
       "s": [
-        "Angela «Nines» Cottereau Hernandez"
+        "Manuela Francisca Ortega San Román"
       ],
-      "b": "2 octubre 1920",
-      "d": "10 marzo 2013"
+      "b": "4 noviembre 1889",
+      "d": "18 noviembre 1967",
+      "l": "Nacimiento: Benavente · Fallecimiento: Madrid",
+      "note": "Casado con Manuela Francisca Ortega San Román el 19 de febrero de 1916 En 1946 instruyó el expediente sobre los servicios de la estación telegráfica de Potes como jefe de Administración Civil de primera clase de Telecomunicación.",
+      "sources": [
+        "https://www.boe.es/gazeta/dias/1946/05/09/pdfs/BOE-U-1946-129.pdf#page=1"
+      ]
     },
     {
       "n": "Avencio Guerra Cadenas",
@@ -59,7 +78,22 @@
       ],
       "b": "7 junio 1849",
       "d": "9 julio 1915",
-      "note": "Médico en Benavente"
+      "note": "La Gaceta publicó su nombramiento como médico de la cárcel del partido de Benavente, con un sueldo anual de 1.000 pesetas. La relación de méritos recoge su ejercicio en La Torre del Valle y Benavente y su asistencia a los enfermos durante la epidemia de cólera de 1885.",
+      "sources": [
+        "https://www.boe.es/gazeta/dias/1888/10/27/pdfs/GMD-1888-301.pdf#page=4"
+      ]
+    },
+    {
+      "n": "Avencio Guerra Ortega",
+      "p": [
+        "Manuela Francisca Ortega San Román",
+        "Aquilino Guerra Hidalgo"
+      ],
+      "s": [
+        "Ángela «Nines» Cottereau Hernández"
+      ],
+      "b": "2 octubre 1920",
+      "d": "10 marzo 2013"
     },
     {
       "n": "Basilisa Guerra Hidalgo",
@@ -67,7 +101,24 @@
         "Basilisa Hidalgo Obregón",
         "Avencio Guerra Cadenas"
       ],
-      "d": "Fallecida en 1954"
+      "d": "1954"
+    },
+    {
+      "n": "Basilisa Guerra Ortega",
+      "p": [
+        "Manuela Francisca Ortega San Román",
+        "Aquilino Guerra Hidalgo"
+      ],
+      "s": [
+        "Rodrigo Lozano de la Fuente"
+      ],
+      "b": "30 septiembre 1923",
+      "d": "Fallecida",
+      "l": "Nacimiento: Benavente",
+      "note": "El registro de personal de 1965 consigna su nacimiento el 30 de septiembre de 1923. El lugar, Benavente, procede del archivo familiar. También aparece como Basilia. Según las notas familiares, tuvo catorce hijos con Rodrigo Lozano de la Fuente.",
+      "sources": [
+        "https://www.boe.es/boe/dias/1965/03/05/pdfs/C00003-00055.pdf#page=32"
+      ]
     },
     {
       "n": "Basilisa Hidalgo Obregón",
@@ -82,130 +133,6 @@
       "d": "1925"
     },
     {
-      "n": "Eulogio Ortega Gonzalez",
-      "p": [
-        "Paz Gonzalez",
-        "Saturnino Ortega"
-      ],
-      "s": [
-        "Isabel San Román Diez"
-      ]
-    },
-    {
-      "n": "Felipa Guerra Hidalgo",
-      "p": [
-        "Basilisa Hidalgo Obregón",
-        "Avencio Guerra Cadenas"
-      ],
-      "d": "Fallecida en 1910"
-    },
-    {
-      "n": "Felipa Cadenas Roble",
-      "p": [],
-      "s": [
-        "Felipe Guerra Rubio"
-      ]
-    },
-    {
-      "n": "Isabel San Román Diez",
-      "p": [
-        "Manuel San Román",
-        "Isabel Diez"
-      ],
-      "s": [
-        "Eulogio Ortega Gonzalez"
-      ]
-    },
-    {
-      "n": "Julio Ortega San Román",
-      "p": [
-        "Eulogio Ortega Gonzalez",
-        "Isabel San Román Diez"
-      ]
-    },
-    {
-      "n": "Manuel Guerra Hidalgo",
-      "p": [
-        "Basilisa Hidalgo Obregón",
-        "Avencio Guerra Cadenas"
-      ],
-      "d": "Fallecido; fechas no indicadas"
-    },
-    {
-      "n": "Manuel Hidalgo Rivera",
-      "p": [],
-      "s": [
-        "Amalia Obregón Torres"
-      ]
-    },
-    {
-      "n": "Mariangeles",
-      "p": [
-        "Angela «Nines» Cottereau Hernandez",
-        "Avencio Guerra Ortega"
-      ]
-    },
-    {
-      "n": "Tomasa del Barrio",
-      "p": [],
-      "s": [
-        "Deogracias Martín"
-      ]
-    },
-    {
-      "n": "Isabel Diez",
-      "p": [],
-      "s": [
-        "Manuel San Román"
-      ]
-    },
-    {
-      "n": "Paloma Díaz",
-      "p": [],
-      "s": [
-        "Tomero"
-      ]
-    },
-    {
-      "n": "Paz Gonzalez",
-      "p": [],
-      "s": [
-        "Saturnino Ortega"
-      ]
-    },
-    {
-      "n": "Aquilino Guerra Hidalgo",
-      "p": [
-        "Basilisa Hidalgo Obregón",
-        "Avencio Guerra Cadenas"
-      ],
-      "s": [
-        "Manuela Francisca Ortega San Román"
-      ],
-      "b": "4 noviembre 1889",
-      "d": "18 noviembre 1967",
-      "l": "Nacimiento: Benavente · Fallecimiento: Madrid",
-      "note": "Casado con Manuela Francisca Ortega San Román el 19 de febrero de 1916"
-    },
-    {
-      "n": "Guerra Martín",
-      "p": [
-        "Urbana Martín Tomero",
-        "Eulogio Guerra Ortega"
-      ]
-    },
-    {
-      "n": "Basilisa Guerra Ortega",
-      "p": [
-        "Manuela Francisca Ortega San Román",
-        "Aquilino Guerra Hidalgo"
-      ],
-      "s": [
-        "Rodrigo Lozano de la Fuente"
-      ],
-      "note": "También citada como Basilia Guerra Ortega. Según las notas del archivo, tuvo catorce hijos con Rodrigo Lozano de la Fuente."
-    },
-    {
       "n": "Carlos Aquilino Guerra Ortega",
       "p": [
         "Manuela Francisca Ortega San Román",
@@ -216,6 +143,45 @@
       "note": "El archivo señala que tuvo posiblemente seis hijos."
     },
     {
+      "n": "Celestino Ortega Argüello",
+      "p": [
+        "María Jacinta Argüello Martínez",
+        "Miguel Ortega Mendoza"
+      ],
+      "d": "Fallecido",
+      "b": "6 abril 1837 (según el árbol Mariño)",
+      "l": "Nacimiento: Benavente (según el árbol Mariño)",
+      "sources": [
+        "https://familiamarino.es/individual.php?pid=I180"
+      ]
+    },
+    {
+      "n": "Deogracias Martín",
+      "p": [],
+      "s": [
+        "Tomasa del Barrio"
+      ],
+      "note": "En los censos de Arevalillo de 1902 y 1924 figura Deogracias Martín Pastor. En Aldeonsancho figura Deogracias Martín Alonso en 1924. La sepultura de Floriano orienta la búsqueda hacia Arevalillo. Para identificar al padre de Marcos hace falta una partida que lo vincule con Tomasa del Barrio.",
+      "sources": [
+        "https://es.geneanet.org/registros/view/2689958?individu_filter=65111906",
+        "https://es.geneanet.org/registros/view/2703802?individu_filter=66134186",
+        "https://es.geneanet.org/registros/view/2703795/2?individu_filter=65936869"
+      ]
+    },
+    {
+      "n": "Escolástica Ortega Argüello",
+      "p": [
+        "María Jacinta Argüello Martínez",
+        "Miguel Ortega Mendoza"
+      ],
+      "b": "10 febrero 1844",
+      "l": "Nacimiento: Benavente",
+      "note": "Hermana de Saturnino según la genealogía Mariño.",
+      "sources": [
+        "https://familiamarino.es/individual.php?pid=I412"
+      ]
+    },
+    {
       "n": "Eulogio Guerra Ortega",
       "p": [
         "Manuela Francisca Ortega San Román",
@@ -224,39 +190,68 @@
       "s": [
         "Urbana Martín Tomero"
       ],
-      "b": "1925",
-      "d": "22 octubre 2010"
+      "b": "7 junio 1925",
+      "d": "22 octubre 2010",
+      "l": "Nacimiento: Benavente · Fallecimiento: Madrid",
+      "note": "La Audiencia Nacional reconoció el 8 de agosto de 1977 como fecha de efectos económicos y administrativos de su nombramiento.",
+      "sources": [
+        "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1984-7446"
+      ]
     },
     {
-      "n": "Maria Isabel Guerra Ortega",
+      "n": "Eulogio Ortega González",
       "p": [
-        "Manuela Francisca Ortega San Román",
-        "Aquilino Guerra Hidalgo"
+        "Paz González Lobón",
+        "Saturnino Ortega Argüello"
       ],
-      "b": "23 septiembre 1917",
-      "d": "11 febrero 2012",
-      "l": "Nacimiento: Benavente · Fallecimiento: Madrid"
+      "s": [
+        "Isabel San Román Diez"
+      ],
+      "b": "28 octubre 1865",
+      "d": "Fallecido",
+      "l": "Nacimiento: Benavente",
+      "note": "El árbol Mariño lo identifica como abogado y licenciado en Filosofía y Letras. Nombra a su hijo Julio Ortega San Román y sitúa en Benavente los nacimientos de sus hermanos Paz y José. En el escalafón de Hacienda figura un empleado de Salamanca del mismo nombre y con ambas titulaciones. Falta cotejar el día de nacimiento con la partida bautismal de Benavente de octubre o noviembre de 1865.",
+      "sources": [
+        "https://familiamarino.es/individual.php?ged=FAMILIA+MARI%C3%91O.GED&pid=I421",
+        "https://www.boe.es/gazeta/dias/1927/03/20/pdfs/C00369-00392.pdf#page=11",
+        "https://www.diocesisdezamora.es/delegaciones/ver-archivo-diocesano-23"
+      ]
+    },
+    {
+      "n": "Felipa Cadenas Roble",
+      "p": [],
+      "s": [
+        "Felipe Guerra Rubio"
+      ],
+      "d": "Fallecida"
+    },
+    {
+      "n": "Felipa Guerra Hidalgo",
+      "p": [
+        "Basilisa Hidalgo Obregón",
+        "Avencio Guerra Cadenas"
+      ],
+      "d": "1910"
     },
     {
       "n": "Felipe Guerra Rubio",
       "p": [],
       "s": [
         "Felipa Cadenas Roble"
-      ]
-    },
-    {
-      "n": "Rodrigo Lozano de la Fuente",
-      "p": [],
-      "s": [
-        "Basilisa Guerra Ortega"
       ],
-      "note": "Médico y político; las notas del archivo lo identifican como esposo de Basilisa Guerra Ortega."
+      "d": "Fallecido"
     },
     {
-      "n": "Deogracias Martín",
-      "p": [],
-      "s": [
-        "Tomasa del Barrio"
+      "n": "Felipe Ortega Argüello",
+      "p": [
+        "María Jacinta Argüello Martínez",
+        "Miguel Ortega Mendoza"
+      ],
+      "b": "26 mayo 1834",
+      "d": "Fallecido",
+      "l": "Nacimiento: Madrid (según el árbol Mariño)",
+      "sources": [
+        "https://familiamarino.es/individual.php?pid=I180"
       ]
     },
     {
@@ -265,75 +260,162 @@
         "Tomasa del Barrio",
         "Deogracias Martín"
       ],
-      "d": "Fallecido; fechas no indicadas"
+      "d": "Fallecido",
+      "l": "Sepultura: Arevalillo de Cega",
+      "note": "El índice del cementerio de Arevalillo de Cega recoge a Floriano Martín del Barrio (1912–2012). Eusebia Martín Martín figura en la misma sepultura. La partida de nacimiento de Floriano permitiría contrastar su filiación.",
+      "sources": [
+        "https://es.geneanet.org/fonds/individus/?go=1&nom=MARTIN+BARRIO&place__0__=Arevalillo+de+Cega&size=50",
+        "https://es.geneanet.org/cementerio/view/9790487/persons/"
+      ]
     },
     {
-      "n": "Manuela Martín del Barrio",
+      "n": "Guerra Martín",
       "p": [
-        "Tomasa del Barrio",
-        "Deogracias Martín"
-      ],
-      "d": "Fallecida; fechas no indicadas"
-    },
-    {
-      "n": "Marcos Martín Del Barrio",
-      "p": [
-        "Tomasa del Barrio",
-        "Deogracias Martín"
-      ],
-      "s": [
-        "Jacinta Tomero Díaz"
-      ],
-      "d": "Fallecido; fechas no indicadas"
-    },
-    {
-      "n": "Teodomiro Martín del Barrio",
-      "p": [
-        "Tomasa del Barrio",
-        "Deogracias Martín"
-      ],
-      "d": "Fallecido; fechas no indicadas"
-    },
-    {
-      "n": "Teógenes Martín del Barrio",
-      "p": [
-        "Tomasa del Barrio",
-        "Deogracias Martín"
-      ],
-      "d": "Fallecido; fechas no indicadas"
-    },
-    {
-      "n": "Urbana Martín Tomero",
-      "p": [
-        "Jacinta Tomero Díaz",
-        "Marcos Martín Del Barrio"
-      ],
-      "s": [
+        "Urbana Martín Tomero",
         "Eulogio Guerra Ortega"
-      ],
-      "b": "31 octubre 1928",
-      "d": "26 marzo 2024"
+      ]
     },
     {
-      "n": "Saturnino Ortega",
+      "n": "Isabel Castrillo Grano",
+      "p": [
+        "María Grano Ares",
+        "Josef Castrillo"
+      ],
+      "s": [
+        "Melchor Argüello"
+      ],
+      "b": "6 diciembre 1681",
+      "d": "5 marzo 1731 (según el árbol Mariño)",
+      "l": "Nacimiento: Villalpando · Fallecimiento: Villalpando · Sepultura: Iglesia de San Andrés de Villalpando",
+      "note": "El año de defunción está mal formado en el GEDCOM. El árbol Mariño da el 5 de marzo de 1731. Las notas familiares sitúan su sepultura junto a sus abuelos maternos en San Andrés de Villalpando.",
+      "sources": [
+        "https://familiamarino.es/individual.php?pid=I495"
+      ]
+    },
+    {
+      "n": "Isabel Diez",
       "p": [],
       "s": [
-        "Paz Gonzalez"
+        "Manuel San Román"
+      ],
+      "d": "Fallecida"
+    },
+    {
+      "n": "Isabel Martínez Argüello",
+      "p": [],
+      "s": [
+        "Vicente Argüello Yela"
+      ],
+      "d": "Fallecida",
+      "l": "Nacimiento: Villalpando · Posible lugar de fallecimiento: Madrid",
+      "note": "El GEDCOM consigna el 28 de octubre de 1801 como nacimiento. El árbol Mariño lo identifica como fecha de su matrimonio con Vicente. Un anuncio de venta menciona unas 240 fanegas en Valdunquillo pertenecientes a una Isabel Martínez de Argüello fallecida en Madrid. El testamentario era Isidoro Cabañas. Su testamento podría confirmar el parentesco.",
+      "sources": [
+        "https://familiamarino.es/individual.php?pid=I317",
+        "https://prensahistorica.mcu.es/en/catalogo_imagenes/grupo.do?path=761684#page=4"
       ]
     },
     {
       "n": "Isabel Ortega San Román",
       "p": [
-        "Eulogio Ortega Gonzalez",
-        "Isabel San Román Diez"
+        "Isabel San Román Diez",
+        "Eulogio Ortega González"
       ],
-      "d": "Fallecida; fechas no indicadas"
+      "d": "Fallecida"
+    },
+    {
+      "n": "Isabel San Román Diez",
+      "p": [
+        "Isabel Diez",
+        "Manuel San Román"
+      ],
+      "s": [
+        "Eulogio Ortega González"
+      ],
+      "d": "Fallecida"
+    },
+    {
+      "n": "Isabel Yela Morales",
+      "p": [],
+      "s": [
+        "Agustín Argüello y Castrillo"
+      ],
+      "d": "30 julio 1796",
+      "l": "Nacimiento: Torija, Guadalajara · Fallecimiento: Palencia · Sepultura: Catedral de Palencia"
+    },
+    {
+      "n": "Jacinta Tomero Díaz",
+      "p": [
+        "Paloma Díaz",
+        "Tomero"
+      ],
+      "s": [
+        "Marcos Martín del Barrio"
+      ],
+      "d": "Fallecida",
+      "note": "Family Echo sitúa a Tomasa y Alberto Tomero Díaz entre los hijos de Jacinta y Marcos. Sus dos apellidos también encajan con la hipótesis de que fueran hermanos de Jacinta. La partida literal de nacimiento de Urbana, del 31 de octubre de 1928 en Aldeonsancho, puede aclarar los nombres de sus abuelos. En los índices locales conviene buscar también la grafía Tornero.",
+      "sources": [
+        "https://es.geneanet.org/registros/view/2703795/2?individu_filter=65936869",
+        "https://diocesisdesegovia.es/archivo-diocesano/"
+      ]
+    },
+    {
+      "n": "Josef Castrillo",
+      "p": [],
+      "s": [
+        "María Grano Ares"
+      ],
+      "d": "31 diciembre 1734"
+    },
+    {
+      "n": "José Ortega González",
+      "p": [
+        "Paz González Lobón",
+        "Saturnino Ortega Argüello"
+      ],
+      "b": "28 julio 1874",
+      "d": "Fallecido",
+      "l": "Nacimiento: Benavente (según el árbol Mariño)",
+      "sources": [
+        "https://familiamarino.es/individual.php?ged=FAMILIA+MARI%C3%91O.GED&pid=I421"
+      ]
+    },
+    {
+      "n": "Julio Ortega San Román",
+      "p": [
+        "Isabel San Román Diez",
+        "Eulogio Ortega González"
+      ],
+      "d": "Fallecido"
+    },
+    {
+      "n": "Manuel Guerra Hidalgo",
+      "p": [
+        "Basilisa Hidalgo Obregón",
+        "Avencio Guerra Cadenas"
+      ],
+      "d": "Fallecido"
+    },
+    {
+      "n": "Manuel Hidalgo Rivera",
+      "p": [],
+      "s": [
+        "Amalia Obregón Torres"
+      ],
+      "d": "Fallecido"
+    },
+    {
+      "n": "Manuel San Román",
+      "p": [],
+      "s": [
+        "Isabel Diez"
+      ],
+      "d": "Fallecido"
     },
     {
       "n": "Manuela Francisca Ortega San Román",
       "p": [
-        "Eulogio Ortega Gonzalez",
-        "Isabel San Román Diez"
+        "Isabel San Román Diez",
+        "Eulogio Ortega González"
       ],
       "s": [
         "Aquilino Guerra Hidalgo"
@@ -344,26 +426,225 @@
       "note": "Casada con Aquilino Guerra Hidalgo el 19 de febrero de 1916"
     },
     {
+      "n": "Manuela Martín del Barrio",
+      "p": [
+        "Tomasa del Barrio",
+        "Deogracias Martín"
+      ],
+      "d": "Fallecida"
+    },
+    {
+      "n": "Marcos Martín del Barrio",
+      "p": [
+        "Tomasa del Barrio",
+        "Deogracias Martín"
+      ],
+      "s": [
+        "Jacinta Tomero Díaz"
+      ],
+      "d": "Fallecido"
+    },
+    {
+      "n": "María Grano Ares",
+      "p": [],
+      "s": [
+        "Josef Castrillo"
+      ],
+      "d": "4 junio 1736"
+    },
+    {
+      "n": "María Isabel Guerra Ortega",
+      "p": [
+        "Manuela Francisca Ortega San Román",
+        "Aquilino Guerra Hidalgo"
+      ],
+      "b": "23 septiembre 1917",
+      "d": "11 febrero 2012",
+      "l": "Nacimiento: Benavente · Fallecimiento: Madrid"
+    },
+    {
+      "n": "María Jacinta Argüello Martínez",
+      "p": [
+        "Isabel Martínez Argüello",
+        "Vicente Argüello Yela"
+      ],
+      "s": [
+        "Miguel Ortega Mendoza"
+      ],
+      "b": "16 diciembre 1803",
+      "d": "21 julio 1890",
+      "l": "Nacimiento: Valdunquillo, Valladolid · Fallecimiento: Benavente",
+      "note": "El árbol Mariño atribuye a otro hijo de sus padres un nacimiento solo treinta días después del suyo. Conviene contrastar la fecha de María Jacinta en el libro de bautismos de Valdunquillo.",
+      "sources": [
+        "https://familiamarino.es/individual.php?pid=I181"
+      ]
+    },
+    {
+      "n": "Melchor Argüello",
+      "p": [],
+      "s": [
+        "Isabel Castrillo Grano"
+      ],
+      "d": "Fallecido",
+      "l": "Nacimiento: Villalpando · Sepultura: Iglesia de Santa María de Villalpando",
+      "note": "Según las notas familiares, recibió sepultura en Santa María de Villalpando junto a sus hijos y figura en la relación de cofrades de la Vera Cruz de 1756.",
+      "sources": [
+        "https://familiamarino.es/pedigree.php?PEDIGREE_GENERATIONS=7&rootid=I2&show_full=1&talloffset=1"
+      ]
+    },
+    {
+      "n": "Miguel Ortega Argüello",
+      "p": [
+        "María Jacinta Argüello Martínez",
+        "Miguel Ortega Mendoza"
+      ],
+      "b": "1840",
+      "l": "Nacimiento: Benavente",
+      "note": "Hermano de Saturnino según la genealogía Mariño.",
+      "sources": [
+        "https://familiamarino.es/individual.php?pid=I412"
+      ]
+    },
+    {
+      "n": "Miguel Ortega Jiménez",
+      "p": [],
+      "s": [
+        "Victoria Mendoza Montero"
+      ],
+      "b": "1775",
+      "d": "Fallecido",
+      "l": "Nacimiento: Cervera del Río Alhama"
+    },
+    {
+      "n": "Miguel Ortega Mendoza",
+      "p": [
+        "Victoria Mendoza Montero",
+        "Miguel Ortega Jiménez"
+      ],
+      "s": [
+        "María Jacinta Argüello Martínez"
+      ],
+      "b": "2 mayo 1798",
+      "d": "1877 o 1878 (1878 en el GEDCOM)",
+      "l": "Nacimiento: Cervera del Río Alhama, La Rioja · Fallecimiento: Benavente",
+      "note": "El árbol Mariño lo identifica como abogado de los Reales Consejos. El GEDCOM sitúa su muerte en 1878 y la genealogía Mariño da 1877 o 1878.",
+      "sources": [
+        "https://familiamarino.es/individual.php?pid=I180"
+      ]
+    },
+    {
       "n": "Nicanor Ortega San Román",
       "p": [
-        "Eulogio Ortega Gonzalez",
-        "Isabel San Román Diez"
+        "Isabel San Román Diez",
+        "Eulogio Ortega González"
       ],
-      "d": "Fallecido; fechas no indicadas"
+      "d": "Fallecido"
+    },
+    {
+      "n": "Paloma Díaz",
+      "p": [],
+      "s": [
+        "Tomero"
+      ]
+    },
+    {
+      "n": "Paz González Lobón",
+      "p": [],
+      "s": [
+        "Saturnino Ortega Argüello"
+      ],
+      "b": "24 enero 1842",
+      "d": "Fallecida",
+      "l": "Nacimiento: Benavente",
+      "note": "El árbol Mariño la identifica como madre de Eulogio, Paz y José. Le atribuye el mismo día y mes de nacimiento que a Saturnino, con un año de diferencia. Ambas fechas están pendientes de cotejo en los libros parroquiales.",
+      "sources": [
+        "https://familiamarino.es/individual.php?pid=I420",
+        "https://familiamarino.es/individual.php?pid=I412"
+      ]
+    },
+    {
+      "n": "Paz Ortega González",
+      "p": [
+        "Paz González Lobón",
+        "Saturnino Ortega Argüello"
+      ],
+      "b": "23 junio 1867",
+      "d": "Fallecida",
+      "l": "Nacimiento: Benavente (según el árbol Mariño)",
+      "sources": [
+        "https://familiamarino.es/individual.php?ged=FAMILIA+MARI%C3%91O.GED&pid=I421"
+      ]
+    },
+    {
+      "n": "Rodrigo Lozano de la Fuente",
+      "p": [],
+      "s": [
+        "Basilisa Guerra Ortega"
+      ],
+      "d": "Fallecido",
+      "note": "Médico y político; las notas del archivo lo identifican como esposo de Basilisa Guerra Ortega."
+    },
+    {
+      "n": "Saturnino Ortega Argüello",
+      "p": [
+        "María Jacinta Argüello Martínez",
+        "Miguel Ortega Mendoza"
+      ],
+      "s": [
+        "Paz González Lobón"
+      ],
+      "b": "24 enero 1841",
+      "d": "Fallecido",
+      "l": "Nacimiento: Ávila",
+      "note": "Las actas municipales lo documentan como alcalde de Benavente. En 1895 pidió que se cubriera la vacante del maestro de música para que los alumnos pudieran continuar las clases. El estudio reproduce su firma. El árbol Mariño también le atribuye la tenencia de alcaldía durante la Primera República.",
+      "sources": [
+        "https://dialnet.unirioja.es/descarga/articulo/2002791.pdf#page=14",
+        "https://familiamarino.es/individual.php?pid=I412"
+      ]
     },
     {
       "n": "Saturnino Ortega San Román",
       "p": [
-        "Eulogio Ortega Gonzalez",
-        "Isabel San Román Diez"
+        "Isabel San Román Diez",
+        "Eulogio Ortega González"
       ],
-      "d": "Fallecido; fechas no indicadas"
+      "d": "Fallecido"
     },
     {
-      "n": "Manuel San Román",
+      "n": "Teodomiro Martín del Barrio",
+      "p": [
+        "Tomasa del Barrio",
+        "Deogracias Martín"
+      ],
+      "d": "Fallecido"
+    },
+    {
+      "n": "Teógenes Martín del Barrio",
+      "p": [
+        "Tomasa del Barrio",
+        "Deogracias Martín"
+      ],
+      "d": "Fallecido",
+      "note": "El Archivo General Militar de Guadalajara conserva un expediente a su nombre en el Regimiento de Infantería Órdenes Militares n.º 37, caja 715, expediente 55820. El índice deja en blanco la provincia y el reemplazo. En 1984 la prensa segoviana recogió la propuesta aprobada de ascenso a sargento de la Policía Municipal de un cabo del mismo nombre. Su identificación con el hermano de Marcos sigue pendiente.",
+      "sources": [
+        "https://patrimoniocultural.defensa.gob.es/sites/default/files/2023-04/48_4_2_148_Regimiento_infanteria_Ordenes_Militares_37.pdf#page=1133",
+        "https://prensahistorica.mcu.es/ca/catalogo_imagenes/grupo.do?path=635809#page=3"
+      ]
+    },
+    {
+      "n": "Tomasa Tomero Díaz",
+      "p": [
+        "Jacinta Tomero Díaz",
+        "Marcos Martín del Barrio"
+      ],
+      "l": "Nacimiento: Cantalejo",
+      "note": "Family Echo registra a Marcos y Jacinta como padres. La filiación está pendiente de comprobación."
+    },
+    {
+      "n": "Tomasa del Barrio",
       "p": [],
       "s": [
-        "Isabel Diez"
+        "Deogracias Martín"
       ]
     },
     {
@@ -374,30 +655,53 @@
       ]
     },
     {
-      "n": "Alberto Tomero Díaz",
+      "n": "Urbana Martín Tomero",
       "p": [
         "Jacinta Tomero Díaz",
-        "Marcos Martín Del Barrio"
-      ],
-      "d": "Fallecido; fechas no indicadas"
-    },
-    {
-      "n": "Jacinta Tomero Díaz",
-      "p": [
-        "Paloma Díaz",
-        "Tomero"
+        "Marcos Martín del Barrio"
       ],
       "s": [
-        "Marcos Martín Del Barrio"
+        "Eulogio Guerra Ortega"
       ],
-      "d": "Fallecida; fechas no indicadas"
+      "b": "31 octubre 1928",
+      "d": "26 marzo 2024",
+      "l": "Nacimiento: Aldeonsancho (Cantalejo) · Fallecimiento: Madrid"
     },
     {
-      "n": "Tomasa Tomero Díaz",
+      "n": "Vicente Argüello Yela",
       "p": [
-        "Jacinta Tomero Díaz",
-        "Marcos Martín Del Barrio"
+        "Isabel Yela Morales",
+        "Agustín Argüello y Castrillo"
+      ],
+      "s": [
+        "Isabel Martínez Argüello"
+      ],
+      "b": "1770",
+      "d": "Fallecido",
+      "l": "Nacimiento: Valencia del Cid",
+      "note": "Según la genealogía Mariño, administró en Valdunquillo los bienes y rentas del conde de Miranda.",
+      "sources": [
+        "https://familiamarino.es/individual.php?pid=I316"
       ]
+    },
+    {
+      "n": "Victoria Mendoza Montero",
+      "p": [],
+      "s": [
+        "Miguel Ortega Jiménez"
+      ],
+      "b": "1775",
+      "d": "Fallecida",
+      "l": "Nacimiento: Aguilar del Río Alhama"
+    },
+    {
+      "n": "Ángela «Nines» Cottereau Hernández",
+      "p": [],
+      "s": [
+        "Avencio Guerra Ortega"
+      ],
+      "b": "1925",
+      "d": "1977"
     }
   ]
 }

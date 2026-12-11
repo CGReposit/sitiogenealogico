@@ -1,0 +1,141 @@
+---
+layout: default
+title: Lugares de origen
+permalink: /lugares-de-origen.html
+description: Mapa de nacimientos y localidades documentadas de la familia Guerra Martín.
+---
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+#origenes h1,#origenes h2,#origenes h3{color:#58232b;margin:1rem 0 .4rem}
+#origenes nav{display:flex;flex-wrap:wrap;gap:1em}
+#origenes button{border:1px solid #58232b;color:#58232b;background:#fff9ef;padding:.55em .9em;font:inherit;border-radius:5px;cursor:pointer;margin:0 .25em .6em 0}
+#origenes button[aria-pressed=true]{background:#58232b;color:white}
+#mapa{height:clamp(330px,52vh,520px);border-radius:8px;isolation:isolate;background:#f4ebdc}
+#mapa img{padding:0;border:0;box-shadow:none;max-width:none}
+#mapa .foco{display:grid;place-items:center;border-radius:50%;font:bold 14px Arial;color:white;text-shadow:0 1px 3px #381612}
+#mapa .foco:focus{outline:2px solid #58232b}
+#indice{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));gap:14px}
+#indice article{background:#fff9ef;border-left:4px solid #989f80;border-radius:5px;padding:1rem;scroll-margin-top:2rem}
+#indice article:target{border-color:#b66c11;background:#ffedc8}
+#indice h3{margin:0;font-size:1.35rem}
+#indice p{margin:.65em 0 0;font-size:.95rem;line-height:1.5}
+#indice small,#origenes b{color:#76501e}
+</style>
+<div id="origenes">
+<nav><a href="{{ '/' | relative_url }}">← Inicio</a><a href="family-directory.html">Registro familiar</a><a href="#indice">Índice de lugares ↓</a></nav>
+<h1>Lugares de origen</h1>
+<p>De los 17 nacimientos con lugar conocido en la familia Guerra Martín, nueve se concentran en dos localidades zamoranas. Cinco antepasados nacieron en Benavente y cuatro en Villalpando.</p>
+<div id="visor" hidden>
+<button aria-pressed="true">Nacimientos</button><button aria-pressed="false">Todos los lugares</button>
+<div id="mapa" role="region" aria-label="Mapa interactivo de lugares de la familia"></div>
+<p aria-live="polite" id="clave"></p>
+</div>
+<h2>Índice de lugares</h2>
+<p>Primero se recogen las localidades de nacimiento, después las demás referencias y al final el topónimo pendiente de localizar. Las menciones en expedientes y archivos no acreditan residencia.</p>
+<div id="indice"><article id="lugar-0" data-count="5" data-point="42.002,-5.676">
+<h3>Benavente</h3><small>Zamora</small>
+<p><b>Nacimientos</b><br>Aquilino Guerra Hidalgo<br>Eulogio Guerra Ortega<br>Eulogio Ortega González<br>Manuela Francisca Ortega San Román<br>Paz González Lobón</p><p><b>Fallecimientos</b><br>María Jacinta Argüello Martínez<br>Miguel Ortega Mendoza</p>
+<p>Avencio Guerra Cadenas ejerció aquí como médico. La imprenta de <a href="aquilino-guerra-hidalgo.html">Aquilino Guerra Hidalgo</a> aparece en documentos de 1916 a 1942.</p></article>
+<article id="lugar-1" data-count="4" data-point="41.865,-5.413">
+<h3>Villalpando</h3><small>Zamora</small>
+<p><b>Nacimientos</b><br>Agustín Argüello y Castrillo<br>Isabel Castrillo Grano<br>Isabel Martínez Argüello<br>Melchor Argüello</p><p><b>Fallecimiento</b><br>Isabel Castrillo Grano</p><p><b>Sepulturas</b><br>Isabel Castrillo Grano · Iglesia de San Andrés de Villalpando<br>Melchor Argüello · Iglesia de Santa María de Villalpando</p>
+</article>
+<article id="lugar-2" data-count="2" data-point="42.006,-1.955">
+<h3>Cervera del Río Alhama</h3><small>La Rioja</small>
+<p><b>Nacimientos</b><br>Miguel Ortega Jiménez<br>Miguel Ortega Mendoza</p>
+</article>
+<article id="lugar-3" data-count="1" data-point="41.963,-1.994">
+<h3>Aguilar del Río Alhama</h3><small>La Rioja</small>
+<p><b>Nacimiento</b><br>Victoria Mendoza Montero</p>
+</article>
+<article id="lugar-4" data-count="1" data-point="41.2515,-3.8705">
+<h3>Aldeonsancho</h3><small>Cantalejo, Segovia</small>
+<p><b>Nacimiento</b><br>Urbana Martín Tomero</p>
+<p>La documentación de 1924 menciona a Deogracias Martín Alonso. La filiación sigue en estudio.</p></article>
+<article id="lugar-5" data-count="1" data-point="40.656,-4.7">
+<h3>Ávila</h3><small>Ávila</small>
+<p><b>Nacimiento</b><br>Saturnino Ortega Argüello</p>
+</article>
+<article id="lugar-6" data-count="1" data-point="40.742,-3.031">
+<h3>Torija</h3><small>Guadalajara</small>
+<p><b>Nacimiento</b><br>Isabel Yela Morales</p>
+</article>
+<article id="lugar-7" data-count="1" data-point="42.04,-5.315">
+<h3>Valdunquillo</h3><small>Valladolid</small>
+<p><b>Nacimiento</b><br>María Jacinta Argüello Martínez</p>
+</article>
+<article id="lugar-8" data-count="0" data-point="40.417,-3.704">
+<h3>Madrid</h3><small>Madrid</small>
+<p><b>Fallecimientos</b><br>Aquilino Guerra Hidalgo<br>Eulogio Guerra Ortega<br>Manuela Francisca Ortega San Román<br>Urbana Martín Tomero</p>
+<p>Posible lugar de fallecimiento de Isabel Martínez Argüello. Una referencia de 1973 en la Universidad Complutense podría corresponder a <a href="eulogio-guerra-ortega.html">Eulogio Guerra Ortega</a>.</p></article>
+<article id="lugar-9" data-count="0" data-point="42.01,-4.535">
+<h3>Palencia</h3><small>Palencia</small>
+<p><b>Fallecimientos</b><br>Agustín Argüello y Castrillo<br>Isabel Yela Morales</p><p><b>Sepulturas</b><br>Agustín Argüello y Castrillo · Catedral de Palencia<br>Isabel Yela Morales · Catedral de Palencia</p>
+</article>
+<article id="lugar-10" data-count="0" data-point="41.162,-3.889">
+<h3>Arevalillo de Cega</h3><small>Segovia</small>
+
+<p>Las listas electorales de 1902 y 1924 mencionan a Deogracias Martín Pastor. Su relación con la familia está pendiente de confirmar.</p></article>
+<article id="lugar-11" data-count="0" data-point="42.09,-5.72">
+<h3>La Torre del Valle</h3><small>Zamora</small>
+
+<p>Referencia al ejercicio de la medicina de Avencio Guerra Cadenas.</p></article>
+<article id="lugar-12" data-count="0" data-point="42.599,-5.57">
+<h3>León</h3><small>León</small>
+
+<p>Una referencia de 1948 de la Delegación de Enseñanza Primaria podría corresponder a <a href="urbana-martin-tomero.html">Urbana Martín Tomero</a>.</p></article>
+<article id="lugar-13" data-count="0" data-point="43.154,-4.623">
+<h3>Potes</h3><small>Cantabria</small>
+
+<p>La estación telegráfica figura en un expediente de 1946 relacionado con Aquilino Guerra Hidalgo. El documento se firmó en Madrid.</p></article>
+<article id="lugar-14" data-count="0" data-point="40.97,-5.66">
+<h3>Salamanca</h3><small>Salamanca</small>
+
+<p>Posible referencia a Eulogio Ortega González en documentación de Hacienda de 1927.</p></article>
+<article id="lugar-15" data-count="0" data-point="40.95,-4.12">
+<h3>Segovia</h3><small>Segovia</small>
+
+<p>Archivo Diocesano. Punto de consulta para la rama segoviana.</p></article>
+<article id="lugar-16" data-count="0" data-point="41.504,-5.745">
+<h3>Zamora</h3><small>Zamora</small>
+
+<p>Atención hospitalaria de Aquilino Guerra Hidalgo tras el accidente de 1938. Archivo Diocesano para la investigación de la rama zamorana.</p></article>
+<article id="lugar-17" data-count="1" >
+<h3>Valencia del Cid</h3><small>Localización pendiente</small>
+<p><b>Nacimiento</b><br>Vicente Argüello Yela</p>
+<p>Se conserva el nombre del archivo genealógico sin asignarle coordenadas.</p></article></div>
+<p><small>Fuentes del índice · <a href="family-directory.html">Registro familiar</a>, fichas biográficas y archivo GEDCOM del 11 de diciembre de 2026.</small></p>
+</div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet.heat@0.2.0/dist/leaflet-heat.js"></script>
+<script>
+(()=>{
+ if(!window.L)return
+ document.getElementById('visor').hidden=false
+ const map=L.map('mapa',{scrollWheelZoom:false}), group=L.layerGroup().addTo(map)
+ L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map)
+ const buttons=document.querySelectorAll('#visor button')
+ function draw(all){
+ group.clearLayers()
+ const points=[], heat=[]
+ buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===all)))
+ document.querySelectorAll('#indice article[data-point]').forEach(a=>{
+ const n=Number(a.dataset.count),name=a.querySelector('h3').textContent
+ if(!all&&!n)return
+ const pt=a.dataset.point.split(',').map(Number)
+ points.push(pt)
+ if(n)heat.push([...pt,n/5])
+ const color=n>=4?'#a21d29':n>=2?'#ce5215':n?'#ab7004':'#476457'
+ const size=n?38+n*11:26
+ const label=name+(n?' · '+n+(n===1?' nacimiento':' nacimientos'):'')
+ const icon=L.divIcon({className:'',iconSize:[size,size],html:'<div class="foco" style="width:100%;height:100%;background:radial-gradient(circle,'+color+' 0 11px,'+color+'99 12px,transparent 71%)">'+(n||'•')+'</div>'})
+ L.marker(pt,{icon,title:label,zIndexOffset:n*10}).addTo(group).bindPopup('<strong>'+label+'</strong><br><a href="#'+a.id+'">Ver ficha ↓</a>')
+ })
+ if(L.heatLayer)L.heatLayer(heat,{radius:32,blur:22,maxZoom:6,gradient:{0.2:"#f6ce53",0.5:"#f18c26",1:"#b21426"}}).addTo(group)
+ map.fitBounds(points,{padding:[35,35]})
+ document.getElementById('clave').textContent='El número indica los nacimientos por localidad. Del ocre al rojo, aumenta la concentración. '+(all?'Los puntos verdes indican otras referencias. ':'')+'Las ubicaciones son aproximadas. Amplía el mapa para separar los puntos cercanos.'
+ }
+ buttons.forEach((b,i)=>b.onclick=()=>draw(i))
+ draw(0)
+})()
+</script>

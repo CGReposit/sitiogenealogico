@@ -33,12 +33,11 @@ description: Archivo genealógico de la familia Guerra-Martín
       <p>Explora las generaciones y sus relaciones familiares en Family Echo.</p>
     </a>
 
-    <div class="archive-card is-coming">
+    <a class="archive-card" href="{{ '/lugares-de-origen.html' | relative_url }}">
       <span class="archive-icon" aria-hidden="true">📍</span>
       <h3>Lugares de origen</h3>
-      <p>Pueblos, ciudades y paisajes ligados a la familia.</p>
-      <span class="coming-label">Próximamente</span>
-    </div>
+      <p>Mapa de nacimientos e índice de localidades vinculadas a la familia.</p>
+    </a>
 
     <div class="archive-card is-coming">
       <span class="archive-icon" aria-hidden="true">🗂️</span>

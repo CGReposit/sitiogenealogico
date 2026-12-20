@@ -1,0 +1,28 @@
+<section id="contribuyentes-1910" class="bio-entry">
+  <time datetime="1910-04-15">15 abril 1910</time>
+  <h3>Los mayores contribuyentes de Aldeonsancho</h3>
+  <div class="bio-columns">
+    <figure class="bio-scan">
+      <a href="{{ '/images/boletines/segovia-1910-04-15-641.webp' | relative_url }}" target="_blank" rel="noopener">
+        <svg viewBox="418 1367 337 558" width="337" height="558" role="img" aria-label="Anuncio 641 del Ayuntamiento de Aldeonsancho. Nombre de {{ page.title }} resaltado en la relación de contribuyentes.">
+          <image href="{{ '/images/boletines/segovia-1910-04-15-641.webp' | relative_url }}" width="1500" height="2048" />
+          <rect x="451" y="{{ include.fila }}" width="{{ include.ancho }}" height="19" rx="1" />
+        </svg>
+        <span>Ver la página completa ↗</span>
+      </a>
+      <figcaption><cite>Boletín de Segovia</cite> · 15 abril 1910<br>Anuncio 641, columnas segunda y tercera</figcaption>
+    </figure>
+    <div>
+      {% if include.nombre == "Galo" %}
+      <p>En la relación municipal se distingue el nombre de Galo y el segundo apellido, Pascual. La tinta del primer apellido se ha perdido en parte. La coincidencia con la lista de 1903 del mismo pueblo hace muy probable la lectura <strong>Galo Tomero Pascual</strong>.</p>
+      <p>Unas líneas antes aparece <strong>Manuel Tomero Pascual</strong>. Comparte los dos apellidos con Galo, pero se desconoce si eran hermanos. Más abajo figura <a href="{{ '/deogracias-martin-alonso.html' | relative_url }}#contribuyentes-1910">Deogracias Martín Alonso</a>.</p>
+      {% else %}
+      <p>En la lista municipal fechada el 17 de marzo, Deogracias figura entre los <strong>24 contribuyentes</strong> de Aldeonsancho. En la misma columna aparece una referencia probable a <a href="{{ '/galo-tomero-pascual.html' | relative_url }}#contribuyentes-1910">Galo Tomero Pascual</a>.</p>
+      <p>Entre los seis concejales figura <strong>Ciriaco Martín Alonso</strong>. La lista distingue a ambos por su nombre y por su condición de concejal o de contribuyente.</p>
+      {% endif %}
+      <p>Por cada concejal, la ley incluía a cuatro vecinos de entre quienes más pagaban en impuestos directos. Juntos elegían al compromisario que representaba al pueblo en la elección de senadores.</p>
+      <p>La lista da una idea de la posición fiscal de {{ include.nombre }} dentro del pueblo. Se desconoce la cuantía que pagaba y qué bienes poseía.</p>
+      <a class="bio-source" href="https://www.boe.es/gazeta/dias/1877/02/10/pdfs/GMD-1877-41.pdf#page=2">Ley electoral del Senado de 1877 · arts. 25–31 ↗</a>
+    </div>
+  </div>
+</section>

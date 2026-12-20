@@ -1,5 +1,5 @@
 {
-  "source": "Exportación GEDCOM de Family Echo del 11 de diciembre de 2026 y fuentes documentales citadas en el registro familiar.",
+  "source": "Exportación GEDCOM de Family Echo del 11 de diciembre de 2026 y fuentes documentales citadas en el registro familiar. Fichas de Deogracias Martín Alonso y Galo Tomero Pascual revisadas con la exportación de Family Echo del 20 de diciembre de 2026 y los boletines de Segovia de 1880, 1903 y 1910.",
   "people": [
     {
       "n": "Agustín Argüello y Castrillo",
@@ -130,16 +130,26 @@
       ]
     },
     {
-      "n": "Deogracias Martín",
+      "n": "Deogracias Martín Alonso",
       "p": [],
       "s": [
         "Tomasa del Barrio"
       ],
-      "note": "En los censos de Arevalillo de 1902 y 1924 figura Deogracias Martín Pastor. En Aldeonsancho figura Deogracias Martín Alonso en 1924. Para identificar al padre de Marcos hace falta una partida que lo vincule con Tomasa del Barrio.",
+      "note": "Labrador según el árbol familiar. Figura en la lista del reemplazo de 1880, en la de interventores de 1903, en la de mayores contribuyentes de 1910 y en el censo de 1924. Las entradas de Deogracias Martín Pastor en Arevalillo se mantienen aparte. Falta confirmar la filiación de Marcos mediante una partida familiar. La coincidencia de nombre en el distrito del Hospital de Madrid en 1919 está sin confirmar. El 5 de julio se publicó la sustitución del suplente segundo.",
+      "b": "1859–1860 (estimación)",
+      "l": "Segovia, localidad de nacimiento desconocida · Documentado en Aldeonsancho",
       "sources": [
+        "images/boletines/segovia-1880-05-12-p3.webp",
+        "images/boletines/segovia-1903-04-21-p5.webp",
+        "images/boletines/segovia-1910-04-15-641.webp",
+        "https://es.geneanet.org/registros/view/2703795/2?individu_filter=65936869"
+      ],
+      "profile": "deogracias-martin-alonso.html",
+      "comparisonSources": [
         "https://es.geneanet.org/registros/view/2689958?individu_filter=65111906",
         "https://es.geneanet.org/registros/view/2703802?individu_filter=66134186",
-        "https://es.geneanet.org/registros/view/2703795/2?individu_filter=65936869"
+        "images/boletines/madrid-1919-07-02-p3.webp",
+        "https://bibliotecavirtualmadrid.comunidad.madrid/bvmadrid_publicacion/es/catalogo_imagenes/imagen.do?path=1085884&posicion=1&registrardownload=1#page=3"
       ]
     },
     {
@@ -219,7 +229,7 @@
       "n": "Floriano Martín del Barrio",
       "p": [
         "Tomasa del Barrio",
-        "Deogracias Martín"
+        "Deogracias Martín Alonso"
       ]
     },
     {
@@ -299,16 +309,17 @@
       "n": "Jacinta Tomero Díaz",
       "p": [
         "Paloma Díaz",
-        "Tomero"
+        "Galo Tomero Pascual"
       ],
       "s": [
         "Marcos Martín del Barrio"
       ],
       "d": "Fallecida",
-      "note": "Family Echo sitúa a Tomasa y Alberto Tomero Díaz entre los hijos de Jacinta y Marcos. Sus dos apellidos también encajan con la hipótesis de que fueran hermanos de Jacinta. La partida literal de nacimiento de Urbana, del 31 de octubre de 1928 en Aldeonsancho, puede aclarar los nombres de sus abuelos. En los índices locales conviene buscar también la grafía Tornero.",
+      "note": "Family Echo sitúa a Tomasa y Alberto Tomero Díaz entre los hijos de Jacinta y Marcos. Sus dos apellidos también encajan con la hipótesis de que fueran hermanos de Jacinta. La partida literal de nacimiento de Urbana, del 31 de octubre de 1928 en Aldeonsancho, puede confirmar si Galo Tomero Pascual y Paloma Díaz eran sus abuelos maternos. En los índices locales conviene buscar también la grafía Tornero.",
       "sources": [
         "https://es.geneanet.org/registros/view/2703795/2?individu_filter=65936869",
-        "https://diocesisdesegovia.es/archivo-diocesano/"
+        "https://diocesisdesegovia.es/archivo-diocesano/",
+        "images/boletines/segovia-1903-04-21-p5.webp"
       ]
     },
     {
@@ -374,14 +385,14 @@
       "n": "Manuela Martín del Barrio",
       "p": [
         "Tomasa del Barrio",
-        "Deogracias Martín"
+        "Deogracias Martín Alonso"
       ]
     },
     {
       "n": "Marcos Martín del Barrio",
       "p": [
         "Tomasa del Barrio",
-        "Deogracias Martín"
+        "Deogracias Martín Alonso"
       ],
       "s": [
         "Jacinta Tomero Díaz"
@@ -478,7 +489,7 @@
       "n": "Paloma Díaz",
       "p": [],
       "s": [
-        "Tomero"
+        "Galo Tomero Pascual"
       ]
     },
     {
@@ -539,14 +550,14 @@
       "n": "Teodomiro Martín del Barrio",
       "p": [
         "Tomasa del Barrio",
-        "Deogracias Martín"
+        "Deogracias Martín Alonso"
       ]
     },
     {
       "n": "Teógenes Martín del Barrio",
       "p": [
         "Tomasa del Barrio",
-        "Deogracias Martín"
+        "Deogracias Martín Alonso"
       ]
     },
     {
@@ -560,14 +571,24 @@
       "n": "Tomasa del Barrio",
       "p": [],
       "s": [
-        "Deogracias Martín"
+        "Deogracias Martín Alonso"
       ]
     },
     {
-      "n": "Tomero",
+      "n": "Galo Tomero Pascual",
       "p": [],
       "s": [
         "Paloma Díaz"
+      ],
+      "l": "Documentado en Aldeonsancho en 1903 y probablemente en 1910",
+      "note": "El boletín electoral de 1903 recoge el nombre Galo Tomero Pascual. La identificación como padre de Jacinta y cónyuge de Paloma Díaz procede del árbol familiar y está pendiente de confirmación documental. La mención de Galo Tomer en 1908 es una pista sin confirmar. La lectura del primer apellido en la lista de contribuyentes de 1910 es probable por el contexto.",
+      "sources": [
+        "images/boletines/segovia-1903-04-21-p5.webp",
+        "images/boletines/segovia-1910-04-15-641.webp"
+      ],
+      "profile": "galo-tomero-pascual.html",
+      "comparisonSources": [
+        "https://ddd.uab.cat/pub/vetesp/vetesp_a1908m9n1833%40unileon.pdf#page=14"
       ]
     },
     {

@@ -1,0 +1,27 @@
+<section id="elecciones-1903" class="bio-entry">
+  <time datetime="1903-04-21">21 abril 1903</time>
+  <h3>La mesa electoral de Aldeonsancho</h3>
+  <div class="bio-columns">
+    <figure class="bio-scan">
+      <a href="{{ '/images/boletines/segovia-1903-04-21-p5.webp' | relative_url }}" target="_blank" rel="noopener">
+        <svg viewBox="552 875 268 282" width="268" height="282" role="img" aria-label="Lista de interventores de Aldeonsancho con el nombre de {{ page.title }} resaltado">
+          <image href="{{ '/images/boletines/segovia-1903-04-21-p5.webp' | relative_url }}" width="1437" height="2048" />
+          <rect x="577" y="{{ include.fila }}" width="{{ include.ancho }}" height="19" rx="1" />
+        </svg>
+        <span>Ver la página completa ↗</span>
+      </a>
+      <figcaption><cite>Boletín de Segovia</cite> · 21 abril 1903<br>Pág. 5, tercera columna</figcaption>
+    </figure>
+    <div>
+      {% if include.nombre == "Galo" %}
+      <p>En el séptimo renglón de la lista de interventores se lee «Galo Tomero Pascual». Tres renglones más arriba figura <a href="{{ '/deogracias-martin-alonso.html' | relative_url }}#elecciones-1903">Deogracias Martín Alonso</a>, a quien el árbol familiar identifica como el otro abuelo de Urbana.</p>
+      <p>La ficha familiar recogía dos posibles nombres de pila, «Gómez» y «Galo». El boletín permite dar preferencia a <strong>Galo</strong>. Para comprobar que se trata del padre de Jacinta haría falta una partida que mencione a ambos.</p>
+      {% else %}
+      <p>Deogracias figura en el cuarto renglón de la lista de interventores. Tres nombres más abajo aparece <a href="{{ '/galo-tomero-pascual.html' | relative_url }}#elecciones-1903">Galo Tomero Pascual</a>. Según el árbol familiar, un hijo de Deogracias y una hija de Galo fueron los padres de Urbana.</p>
+      <p>Las <a href="https://www.boe.es/gazeta/dias/1903/03/27/pdfs/GMD-1903-86.pdf#page=1">elecciones a Cortes</a> estaban convocadas para el 26 de abril. A los interventores les correspondía comprobar el recuento de papeletas y firmar el acta de la mesa.</p>
+      {% endif %}
+      <p>El nombramiento exigía ser elector del municipio y saber leer y escribir. Para saber si {{ include.nombre }} llegó a ejercer el cargo habría que consultar el acta de la votación.</p>
+      <a class="bio-source" href="https://www.boe.es/gazeta/dias/1890/06/29/pdfs/GMD-1890-180.pdf#page=4">Ley electoral de 1890 · arts. 41, 51 y 55 ↗</a>
+    </div>
+  </div>
+</section>

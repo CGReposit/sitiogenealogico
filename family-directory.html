@@ -1,0 +1,473 @@
+---
+layout: default
+title: Registro familiar
+description: Directorio genealógico de la familia Guerra Martín
+permalink: /family-directory.html
+---
+
+
+<style>
+  /* Mejoras tipográficas del directorio familiar */
+  .directory-example .person-dates {
+    font-size: 1.08rem;
+    line-height: 1.55;
+    font-weight: 500;
+    letter-spacing: 0.01em;
+    margin-top: 0.25rem;
+    margin-bottom: 0.85rem;
+  }
+
+  .directory-example .directory-siblings {
+    margin-top: 0.9rem;
+    font: inherit;
+    font-size: 1rem;
+    line-height: 1.65;
+  }
+
+  .directory-example .directory-siblings summary {
+    font: inherit;
+    font-weight: 600;
+    line-height: 1.5;
+    cursor: pointer;
+    padding: 0.2rem 0;
+  }
+
+  .directory-example .directory-siblings ul,
+  .directory-example .directory-siblings p {
+    font: inherit;
+    font-size: 1rem;
+    line-height: 1.65;
+    margin-top: 0.45rem;
+    margin-bottom: 0.35rem;
+  }
+
+  .directory-example .directory-siblings ul {
+    padding-left: 1.35rem;
+  }
+
+  .directory-example .directory-siblings li {
+    font: inherit;
+    line-height: 1.65;
+    margin: 0.2rem 0;
+  }
+
+  .directory-example .directory-siblings summary { display: flex; align-items: center; flex-wrap: wrap; gap: .55rem; font-family: inherit !important; font-size: 1rem !important; color: inherit; list-style: none; }
+  .directory-example .directory-siblings summary::-webkit-details-marker { display: none; }
+  .directory-example .directory-siblings summary::before { content: "▸"; display: inline-block; font-size: .9em; }
+  .directory-example .directory-siblings[open] summary::before { transform: rotate(90deg); }
+  .directory-example .sibling-icons { display: inline-flex; gap: 4px; align-items: center; flex-wrap: wrap; }
+  .directory-example .sibling-icon { width: 12px; height: 24px; flex: 0 0 12px; color: inherit; }
+  .directory-example .directory-siblings ul { list-style: none; padding: 0; margin: .55rem 0 0; }
+  .directory-example .directory-siblings li { display: flex; flex-direction: column; gap: .1rem; padding: .5rem 0; margin: 0; border-top: 1px solid rgba(128,128,128,.22); font-family: inherit !important; font-size: 1rem !important; line-height: 1.5; letter-spacing: normal; }
+  .directory-example .sibling-name { font-weight: 500; }
+  .directory-example .sibling-dates { font-size: .95rem; line-height: 1.5; }
+  .directory-example .directory-siblings p { font-family: inherit !important; font-size: 1rem !important; }
+  .directory-example .directory-siblings > .sibling-icons { display: flex; margin: .65rem 0 .4rem; gap: 5px; }
+  .directory-example .directory-siblings:not([open]) > .sibling-icons { display: none; }
+  .directory-example .directory-person h3 a { color: inherit; text-decoration: underline; text-underline-offset: .15em; }
+  .directory-example .directory-people {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+    gap: 1rem;
+  }
+  .directory-example .directory-person {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  .directory-example .directory-person h3 { margin: 0 0 .25rem; }
+  .directory-example .directory-person .person-dates {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: .3em;
+    font-size: .92rem;
+    line-height: 1.4;
+    margin: 0 0 .3rem;
+  }
+  .directory-example .directory-person .directory-info-row {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr);
+    gap: .1rem;
+    margin: .65rem 0 0;
+    line-height: 1.4;
+  }
+  .directory-example .directory-info-row > span {
+    width: auto !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    white-space: normal;
+    font-size: .93rem;
+  }
+  .directory-example .directory-info-row .directory-info-label { font-size: .82rem; }
+  .directory-example .directory-person .directory-siblings {
+    margin-top: auto;
+    padding-top: .9rem;
+  }
+</style>
+
+<div class="directory-example">
+  <nav class="directory-nav" aria-label="Navegación del directorio">
+    <a href="{{ '/' | relative_url }}">← Página principal</a>
+    <a href="https://www.familyecho.com/?c=bxcotnistqrnpium&amp;f=641068631401477405" target="_blank" rel="noopener noreferrer">Árbol interactivo ↗</a>
+  </nav>
+
+  <header class="directory-title">
+    <h1>Registro familiar</h1>
+    <p>Archivo genealógico de la familia Guerra Martín</p>
+  </header>
+
+  <div class="directory-count">
+    Antepasados directos identificados: <strong>34</strong>
+  </div>
+
+  <div class="directory-explanation">
+    <p>Este directorio recoge la línea directa de ascendencia de la familia Guerra Martín. Todo árbol genealógico parte de una persona de referencia, a partir de la cual se establecen los vínculos de parentesco y se determina la distancia generacional de cada antepasado. En este caso, se toma como punto de referencia a Maite o Guillermo.</p>
+    <p><strong>Maite/Guillermo → Padres → Abuelos → Bisabuelos → Tatarabuelos → etc.</strong></p>
+    <p>El registro recoge a los antepasados directos identificados hasta la fecha, organizados según su distancia generacional, e incluye información complementaria sobre sus respectivos hermanos.</p>
+    <p>Cada uno de los antepasados que figuran en este directorio desempeñó un papel indispensable en la continuidad del linaje familiar. La sucesión de generaciones solo fue posible porque cada una de estas personas existió, sobrevivió y tuvo descendencia, dando continuidad a una historia familiar que perdura hasta el presente.</p>
+  </div>
+
+  <section class="directory-section">
+    <h2>Persona de referencia</h2>
+    <div class="directory-people">
+      <article class="directory-person">
+        <h3>Guerra Martín</h3>
+        <p class="person-dates"><span>1960</span> <span>–&nbsp;presente</span></p>
+        <div class="directory-info-row"><span class="directory-info-label">Lugar de nacimiento:</span><span class="directory-info-value">Madrid</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Padres:</span><span class="directory-info-value">Eulogio Guerra Ortega y Urbana Martín Tomero</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="directory-section">
+    <h2>Padres (1.ª generación)</h2>
+    <div class="directory-people">
+      <article class="directory-person">
+        <h3><a href="{{ '/ancestros/eulogio-guerra-ortega.html' | relative_url }}">Eulogio Guerra Ortega ↗</a></h3>
+        <p class="person-dates"><span>7 junio 1925</span> <span>–&nbsp;22 octubre 2010&nbsp;†</span></p>
+        <div class="directory-info-row"><span class="directory-info-label">Lugar de nacimiento:</span><span class="directory-info-value">Benavente, Zamora</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Padres:</span><span class="directory-info-value">Aquilino Guerra Hidalgo y Manuela Francisca Ortega San Román</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Cónyuge:</span><span class="directory-info-value">Urbana Martín Tomero</span></div>
+        <details class="directory-siblings"><summary>Hermanos</summary>
+          <span class="sibling-icons" aria-hidden="true"><svg class="sibling-icon" viewBox="0 0 24 48" aria-hidden="true" focusable="false"><circle cx="12" cy="5" r="4.3" fill="currentColor"/><path d="M7 11h10q4 0 4 5v13a2 2 0 0 1-4 0V17h-1v28a2.3 2.3 0 0 1-4.6 0V30h-1V45a2.3 2.3 0 0 1-4.6 0V17h-1v12a2 2 0 0 1-4 0V16q0-5 5-5Z" fill="currentColor"/></svg><svg class="sibling-icon" viewBox="0 0 24 48" aria-hidden="true" focusable="false"><circle cx="12" cy="5" r="4.3" fill="currentColor"/><path d="M7 11h10q4 0 4 5v13a2 2 0 0 1-4 0V17h-1v28a2.3 2.3 0 0 1-4.6 0V30h-1V45a2.3 2.3 0 0 1-4.6 0V17h-1v12a2 2 0 0 1-4 0V16q0-5 5-5Z" fill="currentColor"/></svg><svg class="sibling-icon" viewBox="0 0 24 48" aria-hidden="true" focusable="false"><circle cx="12" cy="5" r="4.3" fill="currentColor"/><path d="M7 11h10q4 0 4 5v13a2 2 0 0 1-4 0V17h-1v28a2.3 2.3 0 0 1-4.6 0V30h-1V45a2.3 2.3 0 0 1-4.6 0V17h-1v12a2 2 0 0 1-4 0V16q0-5 5-5Z" fill="currentColor"/></svg><svg class="sibling-icon" viewBox="0 0 24 48" aria-hidden="true" focusable="false"><circle cx="12" cy="5" r="4.3" fill="currentColor"/><path d="M7 11h10q4 0 4 5v13a2 2 0 0 1-4 0V17h-1v28a2.3 2.3 0 0 1-4.6 0V30h-1V45a2.3 2.3 0 0 1-4.6 0V17h-1v12a2 2 0 0 1-4 0V16q0-5 5-5Z" fill="currentColor"/></svg><svg class="sibling-icon" viewBox="0 0 24 48" aria-hidden="true" focusable="false"><circle cx="12" cy="5" r="4.3" fill="currentColor"/><path d="M7 11h10q4 0 4 5v13a2 2 0 0 1-4 0V17h-1v28a2.3 2.3 0 0 1-4.6 0V30h-1V45a2.3 2.3 0 0 1-4.6 0V17h-1v12a2 2 0 0 1-4 0V16q0-5 5-5Z" fill="currentColor"/></svg></span>
+          <ul><li><span class="sibling-name">Ana María Guerra Ortega</span></li><li><span class="sibling-name">Avencio Guerra Ortega</span></li><li><span class="sibling-name">Basilisa Guerra Ortega</span></li><li><span class="sibling-name">Carlos Aquilino Guerra Ortega</span></li><li><span class="sibling-name">María Isabel Guerra Ortega</span></li></ul>
+        </details>
+      </article>
+
+      <article class="directory-person">
+        <h3><a href="{{ '/ancestros/urbana-martin-tomero.html' | relative_url }}">Urbana Martín Tomero ↗</a></h3>
+        <p class="person-dates"><span>31 octubre 1928</span> <span>–&nbsp;26 marzo 2024&nbsp;†</span></p>
+        <div class="directory-info-row"><span class="directory-info-label">Lugar de nacimiento:</span><span class="directory-info-value">Aldeonsancho (Cantalejo), Segovia</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Padres:</span><span class="directory-info-value">Marcos Martín del Barrio y Jacinta Tomero Díaz</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Cónyuge:</span><span class="directory-info-value">Eulogio Guerra Ortega</span></div>
+        <details class="directory-siblings"><summary>Hermanos</summary>
+          <span class="sibling-icons" aria-hidden="true"><svg class="sibling-icon" viewBox="0 0 24 48" aria-hidden="true" focusable="false"><circle cx="12" cy="5" r="4.3" fill="currentColor"/><path d="M7 11h10q4 0 4 5v13a2 2 0 0 1-4 0V17h-1v28a2.3 2.3 0 0 1-4.6 0V30h-1V45a2.3 2.3 0 0 1-4.6 0V17h-1v12a2 2 0 0 1-4 0V16q0-5 5-5Z" fill="currentColor"/></svg><svg class="sibling-icon" viewBox="0 0 24 48" aria-hidden="true" focusable="false"><circle cx="12" cy="5" r="4.3" fill="currentColor"/><path d="M7 11h10q4 0 4 5v13a2 2 0 0 1-4 0V17h-1v28a2.3 2.3 0 0 1-4.6 0V30h-1V45a2.3 2.3 0 0 1-4.6 0V17h-1v12a2 2 0 0 1-4 0V16q0-5 5-5Z" fill="currentColor"/></svg></span>
+          <ul><li><span class="sibling-name">Alberto Martín Tomero</span></li><li><span class="sibling-name">Tomasa Martín Tomero</span></li></ul>
+        </details>
+      </article>
+    </div>
+  </section>
+
+  <section class="directory-section">
+    <h2>Abuelos (2.ª generación)</h2>
+    <div class="directory-people">
+      <article class="directory-person">
+        <h3><a href="{{ '/ancestros/aquilino-guerra-hidalgo.html' | relative_url }}">Aquilino Guerra Hidalgo ↗</a></h3>
+        <p class="person-dates"><span>4 noviembre 1889</span> <span>–&nbsp;18 noviembre 1967&nbsp;†</span></p>
+        <div class="directory-info-row"><span class="directory-info-label">Lugar de nacimiento:</span><span class="directory-info-value">Benavente, Zamora</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Padres:</span><span class="directory-info-value">Avencio Guerra Cadenas y Basilisa Hidalgo Obregón</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Cónyuge:</span><span class="directory-info-value">Manuela Francisca Ortega San Román</span></div>
+        <details class="directory-siblings"><summary>Hermanos</summary>
+          <span class="sibling-icons" aria-hidden="true"><svg class="sibling-icon" viewBox="0 0 24 48" aria-hidden="true" focusable="false"><circle cx="12" cy="5" r="4.3" fill="currentColor"/><path d="M7 11h10q4 0 4 5v13a2 2 0 0 1-4 0V17h-1v28a2.3 2.3 0 0 1-4.6 0V30h-1V45a2.3 2.3 0 0 1-4.6 0V17h-1v12a2 2 0 0 1-4 0V16q0-5 5-5Z" fill="currentColor"/></svg><svg class="sibling-icon" viewBox="0 0 24 48" aria-hidden="true" focusable="false"><circle cx="12" cy="5" r="4.3" fill="currentColor"/><path d="M7 11h10q4 0 4 5v13a2 2 0 0 1-4 0V17h-1v28a2.3 2.3 0 0 1-4.6 0V30h-1V45a2.3 2.3 0 0 1-4.6 0V17h-1v12a2 2 0 0 1-4 0V16q0-5 5-5Z" fill="currentColor"/></svg><svg class="sibling-icon" viewBox="0 0 24 48" aria-hidden="true" focusable="false"><circle cx="12" cy="5" r="4.3" fill="currentColor"/><path d="M7 11h10q4 0 4 5v13a2 2 0 0 1-4 0V17h-1v28a2.3 2.3 0 0 1-4.6 0V30h-1V45a2.3 2.3 0 0 1-4.6 0V17h-1v12a2 2 0 0 1-4 0V16q0-5 5-5Z" fill="currentColor"/></svg><svg class="sibling-icon" viewBox="0 0 24 48" aria-hidden="true" focusable="false"><circle cx="12" cy="5" r="4.3" fill="currentColor"/><path d="M7 11h10q4 0 4 5v13a2 2 0 0 1-4 0V17h-1v28a2.3 2.3 0 0 1-4.6 0V30h-1V45a2.3 2.3 0 0 1-4.6 0V17h-1v12a2 2 0 0 1-4 0V16q0-5 5-5Z" fill="currentColor"/></svg></span>
+          <ul><li><span class="sibling-name">Amalia Guerra Hidalgo</span></li><li><span class="sibling-name">Basilisa Guerra Hidalgo</span></li><li><span class="sibling-name">Felipa Guerra Hidalgo</span></li><li><span class="sibling-name">Manuel Guerra Hidalgo</span></li></ul>
+        </details>
+      </article>
+
+      <article class="directory-person">
+        <h3><a href="{{ '/ancestros/manuela-francisca-ortega-san-roman.html' | relative_url }}">Manuela Francisca Ortega San Román ↗</a></h3>
+        <p class="person-dates"><span>4 octubre 1891</span> <span>–&nbsp;2 agosto 1964&nbsp;†</span></p>
+        <div class="directory-info-row"><span class="directory-info-label">Lugar de nacimiento:</span><span class="directory-info-value">Benavente, Zamora</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Padres:</span><span class="directory-info-value">Eulogio Ortega González e Isabel San Román Diez</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Cónyuge:</span><span class="directory-info-value">Aquilino Guerra Hidalgo</span></div>
+        <details class="directory-siblings"><summary>Hermanos</summary>
+          <span class="sibling-icons" aria-hidden="true"><svg class="sibling-icon" viewBox="0 0 24 48" aria-hidden="true" focusable="false"><circle cx="12" cy="5" r="4.3" fill="currentColor"/><path d="M7 11h10q4 0 4 5v13a2 2 0 0 1-4 0V17h-1v28a2.3 2.3 0 0 1-4.6 0V30h-1V45a2.3 2.3 0 0 1-4.6 0V17h-1v12a2 2 0 0 1-4 0V16q0-5 5-5Z" fill="currentColor"/></svg><svg class="sibling-icon" viewBox="0 0 24 48" aria-hidden="true" focusable="false"><circle cx="12" cy="5" r="4.3" fill="currentColor"/><path d="M7 11h10q4 0 4 5v13a2 2 0 0 1-4 0V17h-1v28a2.3 2.3 0 0 1-4.6 0V30h-1V45a2.3 2.3 0 0 1-4.6 0V17h-1v12a2 2 0 0 1-4 0V16q0-5 5-5Z" fill="currentColor"/></svg><svg class="sibling-icon" viewBox="0 0 24 48" aria-hidden="true" focusable="false"><circle cx="12" cy="5" r="4.3" fill="currentColor"/><path d="M7 11h10q4 0 4 5v13a2 2 0 0 1-4 0V17h-1v28a2.3 2.3 0 0 1-4.6 0V30h-1V45a2.3 2.3 0 0 1-4.6 0V17h-1v12a2 2 0 0 1-4 0V16q0-5 5-5Z" fill="currentColor"/></svg><svg class="sibling-icon" viewBox="0 0 24 48" aria-hidden="true" focusable="false"><circle cx="12" cy="5" r="4.3" fill="currentColor"/><path d="M7 11h10q4 0 4 5v13a2 2 0 0 1-4 0V17h-1v28a2.3 2.3 0 0 1-4.6 0V30h-1V45a2.3 2.3 0 0 1-4.6 0V17h-1v12a2 2 0 0 1-4 0V16q0-5 5-5Z" fill="currentColor"/></svg></span>
+          <ul><li><span class="sibling-name">Isabel Ortega San Román</span></li><li><span class="sibling-name">Julio Ortega San Román</span></li><li><span class="sibling-name">Nicanor Ortega San Román</span></li><li><span class="sibling-name">Saturnino Ortega San Román</span></li></ul>
+        </details>
+      </article>
+
+      <article class="directory-person">
+        <h3 id="familia-martin"><a href="{{ '/ancestros/marcos-martin-del-barrio.html' | relative_url }}">Marcos Martín del Barrio ↗</a></h3>
+        <div class="directory-info-row"><span class="directory-info-label">Padres:</span><span class="directory-info-value"><a href="{{ '/ancestros/deogracias-martin-alonso.html' | relative_url }}">Deogracias Martín Alonso</a> y <a href="{{ '/ancestros/tomasa-del-barrio.html' | relative_url }}">Tomasa del Barrio</a></span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Cónyuge:</span><span class="directory-info-value">Jacinta Tomero Díaz</span></div>
+        <details class="directory-siblings"><summary>Hermanos</summary>
+          <span class="sibling-icons" aria-hidden="true"><svg class="sibling-icon" viewBox="0 0 24 48" aria-hidden="true" focusable="false"><circle cx="12" cy="5" r="4.3" fill="currentColor"/><path d="M7 11h10q4 0 4 5v13a2 2 0 0 1-4 0V17h-1v28a2.3 2.3 0 0 1-4.6 0V30h-1V45a2.3 2.3 0 0 1-4.6 0V17h-1v12a2 2 0 0 1-4 0V16q0-5 5-5Z" fill="currentColor"/></svg><svg class="sibling-icon" viewBox="0 0 24 48" aria-hidden="true" focusable="false"><circle cx="12" cy="5" r="4.3" fill="currentColor"/><path d="M7 11h10q4 0 4 5v13a2 2 0 0 1-4 0V17h-1v28a2.3 2.3 0 0 1-4.6 0V30h-1V45a2.3 2.3 0 0 1-4.6 0V17h-1v12a2 2 0 0 1-4 0V16q0-5 5-5Z" fill="currentColor"/></svg><svg class="sibling-icon" viewBox="0 0 24 48" aria-hidden="true" focusable="false"><circle cx="12" cy="5" r="4.3" fill="currentColor"/><path d="M7 11h10q4 0 4 5v13a2 2 0 0 1-4 0V17h-1v28a2.3 2.3 0 0 1-4.6 0V30h-1V45a2.3 2.3 0 0 1-4.6 0V17h-1v12a2 2 0 0 1-4 0V16q0-5 5-5Z" fill="currentColor"/></svg><svg class="sibling-icon" viewBox="0 0 24 48" aria-hidden="true" focusable="false"><circle cx="12" cy="5" r="4.3" fill="currentColor"/><path d="M7 11h10q4 0 4 5v13a2 2 0 0 1-4 0V17h-1v28a2.3 2.3 0 0 1-4.6 0V30h-1V45a2.3 2.3 0 0 1-4.6 0V17h-1v12a2 2 0 0 1-4 0V16q0-5 5-5Z" fill="currentColor"/></svg></span>
+          <ul><li><span class="sibling-name">Floriano Martín del Barrio</span></li><li><span class="sibling-name">Manuela Martín del Barrio</span></li><li><span class="sibling-name">Teodomiro Martín del Barrio</span></li><li><span class="sibling-name">Teógenes Martín del Barrio</span></li></ul>
+        </details>
+      </article>
+
+      <article class="directory-person">
+        <h3 id="familia-tomero"><a href="{{ '/ancestros/jacinta-tomero-diaz.html' | relative_url }}">Jacinta Tomero Díaz ↗</a></h3>
+        <div class="directory-info-row"><span class="directory-info-label">Padres:</span><span class="directory-info-value"><a href="{{ '/ancestros/galo-tomero-pascual.html' | relative_url }}">Galo Tomero Pascual</a> y <a href="{{ '/ancestros/paloma-diaz.html' | relative_url }}">Paloma Díaz</a></span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Cónyuge:</span><span class="directory-info-value">Marcos Martín del Barrio</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="directory-section">
+    <h2>Bisabuelos (3.ª generación)</h2>
+    <div class="directory-people">
+      <article class="directory-person">
+        <h3><a href="{{ '/ancestros/avencio-guerra-cadenas.html' | relative_url }}">Avencio Guerra Cadenas ↗</a></h3>
+        <p class="person-dates"><span>7 junio 1849</span> <span>–&nbsp;9 julio 1915&nbsp;†</span></p>
+        <div class="directory-info-row"><span class="directory-info-label">Padres:</span><span class="directory-info-value">Felipe Guerra Rubio y Felipa Cadenas Roble</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Cónyuge:</span><span class="directory-info-value">Basilisa Hidalgo Obregón</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Profesión:</span><span class="directory-info-value">Médico en Benavente</span></div>
+      </article>
+
+      <article class="directory-person">
+        <h3><a href="{{ '/ancestros/basilisa-hidalgo-obregon.html' | relative_url }}">Basilisa Hidalgo Obregón ↗</a></h3>
+        <p class="person-dates"><span>1849</span> <span>–&nbsp;1925&nbsp;†</span></p>
+        <div class="directory-info-row"><span class="directory-info-label">Padres:</span><span class="directory-info-value">Manuel Hidalgo Rivera y Amalia Obregón Torres</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Cónyuge:</span><span class="directory-info-value">Avencio Guerra Cadenas</span></div>
+      </article>
+
+      <article class="directory-person">
+        <h3><a href="{{ '/ancestros/eulogio-ortega-gonzalez.html' | relative_url }}">Eulogio Ortega González ↗</a></h3>
+        <p class="person-dates"><span>Nacimiento: 28 octubre 1865</span></p>
+        <div class="directory-info-row"><span class="directory-info-label">Lugar de nacimiento:</span><span class="directory-info-value">Benavente</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Padres:</span><span class="directory-info-value">Saturnino Ortega Argüello y Paz González Lobón</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Cónyuge:</span><span class="directory-info-value">Isabel San Román Diez</span></div>
+        <details class="directory-siblings"><summary>Hermanos</summary>
+          <ul><li><span class="sibling-name">Paz Ortega González</span></li><li><span class="sibling-name">José Ortega González</span></li></ul>
+        </details>
+      </article>
+
+      <article class="directory-person">
+        <h3><a href="{{ '/ancestros/isabel-san-roman-diez.html' | relative_url }}">Isabel San Román Diez ↗</a></h3>
+        <div class="directory-info-row"><span class="directory-info-label">Padres:</span><span class="directory-info-value">Manuel San Román e Isabel Diez</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Cónyuge:</span><span class="directory-info-value">Eulogio Ortega González</span></div>
+      </article>
+
+      <article class="directory-person">
+        <h3 id="deogracias-martin-alonso"><a href="{{ '/ancestros/deogracias-martin-alonso.html' | relative_url }}">Deogracias Martín Alonso ↗</a></h3>
+        <p class="person-dates"><span>Nacimiento estimado: 1859–1860</span></p>
+        <div class="directory-info-row"><span class="directory-info-label">Lugar de nacimiento:</span><span class="directory-info-value">Segovia (localidad desconocida)</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Cónyuge:</span><span class="directory-info-value"><a href="{{ '/ancestros/tomasa-del-barrio.html' | relative_url }}">Tomasa del Barrio</a></span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Profesión:</span><span class="directory-info-value">Labrador</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">En Aldeonsancho:</span><span class="directory-info-value">Interventor electoral (1903). Figura entre los mayores contribuyentes en 1910.</span></div>
+      </article>
+
+      <article class="directory-person">
+        <h3 id="tomasa-del-barrio"><a href="{{ '/ancestros/tomasa-del-barrio.html' | relative_url }}">Tomasa del Barrio ↗</a></h3>
+        <div class="directory-info-row"><span class="directory-info-label">Cónyuge:</span><span class="directory-info-value"><a href="{{ '/ancestros/deogracias-martin-alonso.html' | relative_url }}">Deogracias Martín Alonso</a></span></div>
+      </article>
+
+      <article class="directory-person">
+        <h3 id="galo-tomero-pascual"><a href="{{ '/ancestros/galo-tomero-pascual.html' | relative_url }}">Galo Tomero Pascual ↗</a></h3>
+        <div class="directory-info-row"><span class="directory-info-label">Cónyuge:</span><span class="directory-info-value"><a href="{{ '/ancestros/paloma-diaz.html' | relative_url }}">Paloma Díaz</a></span></div>
+        <div class="directory-info-row"><span class="directory-info-label">En Aldeonsancho:</span><span class="directory-info-value">Interventor electoral (1903). Probable mención entre los mayores contribuyentes en 1910.</span></div>
+      </article>
+
+      <article class="directory-person">
+        <h3 id="paloma-diaz"><a href="{{ '/ancestros/paloma-diaz.html' | relative_url }}">Paloma Díaz ↗</a></h3>
+        <div class="directory-info-row"><span class="directory-info-label">Cónyuge:</span><span class="directory-info-value"><a href="{{ '/ancestros/galo-tomero-pascual.html' | relative_url }}">Galo Tomero Pascual</a></span></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="directory-section">
+    <h2>Tatarabuelos (4.ª generación)</h2>
+    <div class="directory-people">
+      <article class="directory-person">
+        <h3>Felipe Guerra Rubio</h3>
+        <div class="directory-info-row"><span class="directory-info-label">Cónyuge:</span><span class="directory-info-value">Felipa Cadenas Roble</span></div>
+      </article>
+
+      <article class="directory-person">
+        <h3>Felipa Cadenas Roble</h3>
+        <div class="directory-info-row"><span class="directory-info-label">Cónyuge:</span><span class="directory-info-value">Felipe Guerra Rubio</span></div>
+      </article>
+
+      <article class="directory-person">
+        <h3>Manuel Hidalgo Rivera</h3>
+        <div class="directory-info-row"><span class="directory-info-label">Cónyuge:</span><span class="directory-info-value">Amalia Obregón Torres</span></div>
+      </article>
+
+      <article class="directory-person">
+        <h3>Amalia Obregón Torres</h3>
+        <p class="person-dates"><span>Defunción: 1904</span></p>
+        <div class="directory-info-row"><span class="directory-info-label">Cónyuge:</span><span class="directory-info-value">Manuel Hidalgo Rivera</span></div>
+      </article>
+
+      <article class="directory-person">
+        <h3>Saturnino Ortega Argüello</h3>
+        <p class="person-dates"><span>Nacimiento: 24 enero 1841</span></p>
+        <div class="directory-info-row"><span class="directory-info-label">Lugar de nacimiento:</span><span class="directory-info-value">Ávila</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Padres:</span><span class="directory-info-value">Miguel Ortega Mendoza y María Jacinta Argüello Martínez</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Cónyuge:</span><span class="directory-info-value">Paz González Lobón</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Cargos:</span><span class="directory-info-value">Teniente de alcalde y alcalde de Benavente</span></div>
+        <details class="directory-siblings"><summary>Hermanos</summary>
+          <ul><li><span class="sibling-name">Felipe Ortega Argüello</span></li><li><span class="sibling-name">Celestino Ortega Argüello</span></li><li><span class="sibling-name">Miguel Ortega Argüello</span></li><li><span class="sibling-name">Escolástica Ortega Argüello</span></li></ul>
+        </details>
+        <div class="directory-info-row"><span class="directory-info-label">Documento:</span><span class="directory-info-value"><a href="https://www.boe.es/diario_gazeta/comun/pdf.php?do=1&amp;p=1893%2F02%2F20%2Fpdfs%2FGMD-1893-51.pdf#page=6">Gaceta de Madrid, 20 febrero 1893</a></span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Fuente:</span><span class="directory-info-value"><a href="https://familiamarino.es/individual.php?pid=I412&amp;ged=FAMILIA%20MARI%C3%91O.GED&amp;tab=0">Familia Mariño Ortega · I412</a></span></div>
+      </article>
+
+      <article class="directory-person">
+        <h3>Paz González Lobón</h3>
+        <p class="person-dates"><span>Nacimiento: 24 enero 1842</span></p>
+        <div class="directory-info-row"><span class="directory-info-label">Lugar de nacimiento:</span><span class="directory-info-value">Benavente</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Cónyuge:</span><span class="directory-info-value">Saturnino Ortega Argüello</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Fuente:</span><span class="directory-info-value"><a href="https://familiamarino.es/individual.php?pid=I420&amp;ged=FAMILIA%20MARI%C3%91O.GED&amp;tab=0">Familia Mariño Ortega · I420</a></span></div>
+      </article>
+
+      <article class="directory-person">
+        <h3>Manuel San Román</h3>
+        <div class="directory-info-row"><span class="directory-info-label">Cónyuge:</span><span class="directory-info-value">Isabel Diez</span></div>
+      </article>
+
+      <article class="directory-person">
+        <h3>Isabel Diez</h3>
+        <div class="directory-info-row"><span class="directory-info-label">Cónyuge:</span><span class="directory-info-value">Manuel San Román</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="directory-section">
+    <h2>Antepasados de la 5.ª generación</h2>
+    <div class="directory-people">
+      <article class="directory-person">
+        <h3>Miguel Ortega Mendoza</h3>
+        <p class="person-dates"><span>2 mayo 1798</span> <span>–&nbsp;1877/78&nbsp;†</span></p>
+        <div class="directory-info-row"><span class="directory-info-label">Lugar de nacimiento:</span><span class="directory-info-value">Cervera del Río Alhama, La Rioja</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Padres:</span><span class="directory-info-value">Victoria Mendoza Montero y Miguel Ortega Jiménez</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Cónyuge:</span><span class="directory-info-value">María Jacinta Argüello Martínez</span></div>
+        <details class="directory-siblings"><summary>Hermanos</summary>
+          <ul><li><span class="sibling-name">María Jesús Ortega Mendoza</span></li><li><span class="sibling-name">Fermina Ortega Mendoza</span></li></ul>
+        </details>
+        <div class="directory-info-row"><span class="directory-info-label">Profesión:</span><span class="directory-info-value">Abogado de los Reales Consejos</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Fuente:</span><span class="directory-info-value"><a href="https://familiamarino.es/individual.php?pid=I180&amp;ged=FAMILIA%20MARI%C3%91O.GED&amp;tab=0">Familia Mariño Ortega · I180</a></span></div>
+      </article>
+      <article class="directory-person">
+        <h3>María Jacinta Argüello Martínez</h3>
+        <p class="person-dates"><span>16 diciembre 1803</span> <span>–&nbsp;21 julio 1890&nbsp;†</span></p>
+        <div class="directory-info-row"><span class="directory-info-label">Lugar de nacimiento:</span><span class="directory-info-value">Valdunquillo, Valladolid</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Padres:</span><span class="directory-info-value">Isabel Martínez Argüello y Vicente Argüello Yela</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Cónyuge:</span><span class="directory-info-value">Miguel Ortega Mendoza</span></div>
+        <details class="directory-siblings"><summary>Hermanos</summary>
+          <ul><li><span class="sibling-name">Julián Basiliso Argüello Martínez</span></li><li><span class="sibling-name">Ignacio Argüello Martínez</span></li><li><span class="sibling-name">Juana Dominga Argüello Martínez</span></li><li><span class="sibling-name">Ezequiel Casildo Argüello Martínez</span></li></ul>
+        </details>
+        <div class="directory-info-row"><span class="directory-info-label">Fuente:</span><span class="directory-info-value"><a href="https://familiamarino.es/individual.php?pid=I181&amp;ged=FAMILIA%20MARI%C3%91O.GED&amp;tab=0">Familia Mariño Ortega · I181</a></span></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="directory-section">
+    <h2>Antepasados de la 6.ª generación</h2>
+    <div class="directory-people">
+      <article class="directory-person">
+        <h3>Miguel Ortega Jiménez</h3>
+        <p class="person-dates"><span>Nacimiento: 1775</span></p>
+        <div class="directory-info-row"><span class="directory-info-label">Lugar de nacimiento:</span><span class="directory-info-value">Cervera del Río Alhama</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Cónyuge:</span><span class="directory-info-value">Victoria Mendoza Montero</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Fuente:</span><span class="directory-info-value"><a href="https://familiamarino.es/individual.php?pid=I417&amp;ged=FAMILIA%20MARI%C3%91O.GED&amp;tab=0">Familia Mariño Ortega · I417</a></span></div>
+      </article>
+      <article class="directory-person">
+        <h3>Victoria Mendoza Montero</h3>
+        <p class="person-dates"><span>Nacimiento: 1775</span></p>
+        <div class="directory-info-row"><span class="directory-info-label">Lugar de nacimiento:</span><span class="directory-info-value">Aguilar del Río Alhama</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Cónyuge:</span><span class="directory-info-value">Miguel Ortega Jiménez</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Fuente:</span><span class="directory-info-value"><a href="https://familiamarino.es/individual.php?pid=I416&amp;ged=FAMILIA%20MARI%C3%91O.GED&amp;tab=0">Familia Mariño Ortega · I416</a></span></div>
+      </article>
+      <article class="directory-person">
+        <h3>Vicente Argüello Yela</h3>
+        <p class="person-dates"><span>Nacimiento: 1770</span></p>
+        <div class="directory-info-row"><span class="directory-info-label">Lugar de nacimiento:</span><span class="directory-info-value">Valencia del Cid</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Padres:</span><span class="directory-info-value">Isabel Yela Morales y Agustín Argüello y Castrillo</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Cónyuge:</span><span class="directory-info-value">Isabel Martínez Argüello</span></div>
+        <details class="directory-siblings"><summary>Hermanos</summary>
+          <ul><li><span class="sibling-name">Roque Argüello Yela</span></li><li><span class="sibling-name">Isabel Argüello Yela</span></li><li><span class="sibling-name">Josefa Argüello Yela</span></li></ul>
+        </details>
+        <div class="directory-info-row"><span class="directory-info-label">Matrimonio:</span><span class="directory-info-value">28 octubre 1801</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Fuente:</span><span class="directory-info-value"><a href="https://familiamarino.es/individual.php?pid=I316&amp;ged=FAMILIA%20MARI%C3%91O.GED&amp;tab=0">Familia Mariño Ortega · I316</a></span></div>
+      </article>
+      <article class="directory-person">
+        <h3>Isabel Martínez Argüello</h3>
+        <div class="directory-info-row"><span class="directory-info-label">Lugar de nacimiento:</span><span class="directory-info-value">Villalpando</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Cónyuge:</span><span class="directory-info-value">Vicente Argüello Yela</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Matrimonio:</span><span class="directory-info-value">28 octubre 1801</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Fuente:</span><span class="directory-info-value"><a href="https://familiamarino.es/individual.php?pid=I317&amp;ged=FAMILIA%20MARI%C3%91O.GED&amp;tab=0">Familia Mariño Ortega · I317</a></span></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="directory-section">
+    <h2>Antepasados de la 7.ª generación</h2>
+    <div class="directory-people">
+      <article class="directory-person">
+        <h3>Agustín Argüello y Castrillo</h3>
+        <p class="person-dates"><span>27 agosto 1725</span> <span>–&nbsp;15 octubre 1804&nbsp;†</span></p>
+        <div class="directory-info-row"><span class="directory-info-label">Lugar de nacimiento:</span><span class="directory-info-value">Villalpando</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Padres:</span><span class="directory-info-value">Isabel Castrillo Grano y Melchor Argüello</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Cónyuge:</span><span class="directory-info-value">Isabel Yela Morales</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Profesión:</span><span class="directory-info-value">Primer cirujano del Ejército</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Fuente:</span><span class="directory-info-value"><a href="https://familiamarino.es/individual.php?pid=I462&amp;ged=FAMILIA%20MARI%C3%91O.GED&amp;tab=0">Familia Mariño Ortega · I462</a></span></div>
+      </article>
+      <article class="directory-person">
+        <h3>Isabel Yela Morales</h3>
+        <p class="person-dates"><span>Defunción: 30 julio 1796</span></p>
+        <div class="directory-info-row"><span class="directory-info-label">Lugar de nacimiento:</span><span class="directory-info-value">Torija, Guadalajara</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Cónyuge:</span><span class="directory-info-value">Agustín Argüello y Castrillo</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Fuente:</span><span class="directory-info-value"><a href="https://familiamarino.es/individual.php?pid=I463&amp;ged=FAMILIA%20MARI%C3%91O.GED&amp;tab=0">Familia Mariño Ortega · I463</a></span></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="directory-section">
+    <h2>Antepasados de la 8.ª generación</h2>
+    <div class="directory-people">
+      <article class="directory-person">
+        <h3>Melchor Argüello</h3>
+        <div class="directory-info-row"><span class="directory-info-label">Lugar de nacimiento:</span><span class="directory-info-value">Villalpando</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Cónyuge:</span><span class="directory-info-value">Isabel Castrillo Grano</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Fuente:</span><span class="directory-info-value"><a href="https://familiamarino.es/individual.php?pid=I464&amp;ged=FAMILIA%20MARI%C3%91O.GED&amp;tab=0">Familia Mariño Ortega · I464</a></span></div>
+      </article>
+      <article class="directory-person">
+        <h3>Isabel Castrillo Grano</h3>
+        <p class="person-dates"><span>6 diciembre 1681</span> <span>–&nbsp;5 marzo 1731&nbsp;†</span></p>
+        <div class="directory-info-row"><span class="directory-info-label">Lugar de nacimiento:</span><span class="directory-info-value">Villalpando</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Padres:</span><span class="directory-info-value">María Grano Ares y Josef Castrillo</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Cónyuge:</span><span class="directory-info-value">Melchor Argüello</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Fuente:</span><span class="directory-info-value"><a href="https://familiamarino.es/individual.php?pid=I465&amp;ged=FAMILIA%20MARI%C3%91O.GED&amp;tab=0">Familia Mariño Ortega · I465</a></span></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="directory-section">
+    <h2>Antepasados de la 9.ª generación</h2>
+    <div class="directory-people">
+      <article class="directory-person">
+        <h3>Josef Castrillo</h3>
+        <p class="person-dates"><span>Defunción: 31 diciembre 1734</span></p>
+        <div class="directory-info-row"><span class="directory-info-label">Cónyuge:</span><span class="directory-info-value">María Grano Ares</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Fuente:</span><span class="directory-info-value"><a href="https://familiamarino.es/individual.php?pid=I493&amp;ged=FAMILIA%20MARI%C3%91O.GED&amp;tab=0">Familia Mariño Ortega · I493</a></span></div>
+      </article>
+      <article class="directory-person">
+        <h3>María Grano Ares</h3>
+        <p class="person-dates"><span>Defunción: 4 junio 1736</span></p>
+        <div class="directory-info-row"><span class="directory-info-label">Cónyuge:</span><span class="directory-info-value">Josef Castrillo</span></div>
+        <div class="directory-info-row"><span class="directory-info-label">Fuente:</span><span class="directory-info-value"><a href="https://familiamarino.es/individual.php?pid=I495&amp;ged=FAMILIA%20MARI%C3%91O.GED&amp;tab=0">Familia Mariño Ortega · I495</a></span></div>
+      </article>
+    </div>
+  </section>
+
+  <div class="directory-source">
+    <strong>Fuentes</strong><p>Family Echo (20 diciembre 2026), árbol de la familia Mariño, <em>Boletín de Segovia</em> (12 mayo 1880, 21 abril 1903 y 15 abril 1910) y documentación de los perfiles individuales. Algunas fechas y relaciones familiares siguen pendientes de verificación.</p>
+  </div>
+
+  <div class="directory-action">
+    <a class="directory-button" href="https://www.familyecho.com/?c=bxcotnistqrnpium&amp;f=641068631401477405" target="_blank" rel="noopener noreferrer">Ver el árbol completo</a>
+  </div>
+</div>
+
